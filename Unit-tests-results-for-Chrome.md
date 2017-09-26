@@ -5,71 +5,71 @@ AsyncChromeDriver 0.2.6
 AsyncWebDriver 1.2.8
 Chrome 61.0.3163.100
 
-* [AtomsInjectionTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/AtomsInjectionTest.cs): 1 passed, 0 failed  
-* [ChildrenFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ChildrenFindingTest.cs): 17 passed, 4 failed  
-* [ClearTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClearTest.cs): 0 passed, 7 failed  
-* [ClickScrollingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 8 passed, 5 failed  
-* [ClickTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickTest.cs): 20 passed, 7 failed  
-* [CookieImplementationTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieImplementationTest.cs): 0 passed, 28 failed  
-* [CookieTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieTest.cs): 7 passed, 0 failed  
-* [CorrectEventFiringTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CorrectEventFiringTest.cs): 22 passed, 7 failed  
-* [CssValueTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CssValueTest.cs): 2 passed, 0 failed  
-* [DriverDisposalTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverDisposalTest.cs): 6 passed, 3 failed  
-* [DriverElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverElementFindingTest.cs): 14 passed, 0 failed  
-* [ElementAttributeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementAttributeTest.cs): 28 passed, 1 failed  
-* [ElementElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementElementFindingTest.cs): 14 passed, 0 failed  
-* [ElementEqualityTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementEqualityTest.cs): 1 passed, 3 failed  
-* [ElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementFindingTest.cs): 68 passed, 31 failed  
-* [ElementPropertyTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementPropertyTest.cs): 0 passed, 0 failed  
-* [ElementSelectingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementSelectingTest.cs): 17 passed, 0 failed  
-* [ErrorsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ErrorsTest.cs): 1 passed, 0 failed  
-* [ExecutingAsyncJavascriptTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingAsyncJavascriptTest.cs): 6 passed, 11 failed  
-* [ExecutingJavascriptTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingJavascriptTest.cs): 34 passed, 3 failed  
-* [FormHandlingTests](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FormHandlingTests.cs): 14 passed, 11 failed  
-* [FrameSwitchingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FrameSwitchingTest.cs): 16 passed, 19 failed  
-* [GetMultipleAttributeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/GetMultipleAttributeTest.cs): 5 passed, 0 failed  
-* [AppCacheTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/AppCacheTest.cs): 0 passed, 1 failed  
-* [LocalStorageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocalStorageTest.cs): 0 passed, 5 failed  
-* [LocationContextTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocationContextTest.cs): 0 passed, 0 failed  
-* [SessionStorageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/SessionStorageTest.cs): 0 passed, 5 failed  
-* [I18Test](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/I18Test.cs): 3 passed, 0 failed  
-* [ImplicitWaitTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ImplicitWaitTest.cs): 4 passed, 3 failed  
-* [BasicKeyboardInterfaceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicKeyboardInterfaceTest.cs): 4 passed, 0 failed  
-* [BasicMouseInterfaceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicMouseInterfaceTest.cs): 11 passed, 3 failed  
-* [CombinedInputActionsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/CombinedInputActionsTest.cs): 5 passed, 5 failed  
-* [DragAndDropTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/DragAndDropTest.cs): 2 passed, 8 failed  
-* [JavascriptEnabledBrowserTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/JavascriptEnabledBrowserTest.cs): 8 passed, 8 failed  
-* [MiscTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 3 passed, 1 failed  
-* [NavigationTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/NavigationTest.cs): 5 passed, 2 failed  
-* [ObjectStateAssumptionsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ObjectStateAssumptionsTest.cs): 2 passed, 1 failed  
-* [PageLoadingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PageLoadingTest.cs): 8 passed, 7 failed  
-* [PartialLinkTextMatchTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PartialLinkTextMatchTest.cs): 6 passed, 0 failed  
-* [PositionAndSizeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PositionAndSizeTest.cs): 1 passed, 10 failed  
-* [SelectElementHandlingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SelectElementHandlingTest.cs): 4 passed, 0 failed  
-* [SlowLoadingPageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 2 passed, 1 failed  
-* [StaleElementReferenceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 0 passed, 3 failed  
-* [SvgDocumentTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgDocumentTest.cs): 1 passed, 0 failed  
-* [SvgElementTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgElementTest.cs): 2 passed, 0 failed  
-* [TagNameTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TagNameTest.cs): 1 passed, 0 failed  
-* [TakesScreenshotTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TakesScreenshotTest.cs): 2 passed, 0 failed  
-* [TargetLocatorTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TargetLocatorTest.cs): 2 passed, 5 failed  
-* [TextHandlingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 26 passed, 7 failed  
-* [TextPagesTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextPagesTest.cs): 0 passed, 1 failed  
-* [TypingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TypingTest.cs): 21 passed, 18 failed  
-* [UploadTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/UploadTest.cs): 0 passed, 2 failed  
-* [VisibilityTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/VisibilityTest.cs): 14 passed, 6 failed  
-* [WebElementTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WebElementTest.cs): 5 passed, 8 failed  
-* [WindowSwitchingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowSwitchingTest.cs): 2 passed, 8 failed  
-* [WindowTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowTest.cs): 0 passed, 0 failed  
-* [XPathElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 6 passed, 10 failed  
+* [AtomsInjectionTest](#AtomsInjectionTestcs-1-passed-0-failed): 1 passed, 0 failed  
+* [ChildrenFindingTest](#ChildrenFindingTestcs-17-passed-4-failed): 17 passed, 4 failed  
+* [ClearTest](#ClearTestcs-0-passed-7-failed): 0 passed, 7 failed  
+* [ClickScrollingTest](#ClickScrollingTestcs-8-passed-5-failed): 8 passed, 5 failed  
+* [ClickTest](#ClickTestcs-20-passed-7-failed): 20 passed, 7 failed  
+* [CookieImplementationTest](#CookieImplementationTestcs-0-passed-28-failed): 0 passed, 28 failed  
+* [CookieTest](#CookieTestcs-7-passed-0-failed): 7 passed, 0 failed  
+* [CorrectEventFiringTest](#CorrectEventFiringTestcs-22-passed-7-failed): 22 passed, 7 failed  
+* [CssValueTest](#CssValueTestcs-2-passed-0-failed): 2 passed, 0 failed  
+* [DriverDisposalTest](#DriverDisposalTestcs-6-passed-3-failed): 6 passed, 3 failed  
+* [DriverElementFindingTest](#DriverElementFindingTestcs-14-passed-0-failed): 14 passed, 0 failed  
+* [ElementAttributeTest](#ElementAttributeTestcs-28-passed-1-failed): 28 passed, 1 failed  
+* [ElementElementFindingTest](#ElementElementFindingTestcs-14-passed-0-failed): 14 passed, 0 failed  
+* [ElementEqualityTest](#ElementEqualityTestcs-1-passed-3-failed): 1 passed, 3 failed  
+* [ElementFindingTest](#ElementFindingTestcs-68-passed-31-failed): 68 passed, 31 failed  
+* [ElementPropertyTest](#ElementPropertyTestcs-0-passed-0-failed): 0 passed, 0 failed  
+* [ElementSelectingTest](#ElementSelectingTestcs-17-passed-0-failed): 17 passed, 0 failed  
+* [ErrorsTest](#ErrorsTestcs-1-passed-0-failed): 1 passed, 0 failed  
+* [ExecutingAsyncJavascriptTest](#ExecutingAsyncJavascriptTestcs-6-passed-11-failed): 6 passed, 11 failed  
+* [ExecutingJavascriptTest](#ExecutingJavascriptTestcs-34-passed-3-failed): 34 passed, 3 failed  
+* [FormHandlingTests](#FormHandlingTestscs-14-passed-11-failed): 14 passed, 11 failed  
+* [FrameSwitchingTest](#FrameSwitchingTestcs-16-passed-19-failed): 16 passed, 19 failed  
+* [GetMultipleAttributeTest](#GetMultipleAttributeTestcs-5-passed-0-failed): 5 passed, 0 failed  
+* [AppCacheTest](#AppCacheTestcs-0-passed-1-failed): 0 passed, 1 failed  
+* [LocalStorageTest](#LocalStorageTestcs-0-passed-5-failed): 0 passed, 5 failed  
+* [LocationContextTest](#LocationContextTestcs-0-passed-0-failed): 0 passed, 0 failed  
+* [SessionStorageTest](#SessionStorageTestcs-0-passed-5-failed): 0 passed, 5 failed  
+* [I18Test](#I18Testcs-3-passed-0-failed): 3 passed, 0 failed  
+* [ImplicitWaitTest](#ImplicitWaitTestcs-4-passed-3-failed): 4 passed, 3 failed  
+* [BasicKeyboardInterfaceTest](#BasicKeyboardInterfaceTestcs-4-passed-0-failed): 4 passed, 0 failed  
+* [BasicMouseInterfaceTest](#BasicMouseInterfaceTestcs-11-passed-3-failed): 11 passed, 3 failed  
+* [CombinedInputActionsTest](#CombinedInputActionsTestcs-5-passed-5-failed): 5 passed, 5 failed  
+* [DragAndDropTest](#DragAndDropTestcs-2-passed-8-failed): 2 passed, 8 failed  
+* [JavascriptEnabledBrowserTest](#JavascriptEnabledBrowserTestcs-8-passed-8-failed): 8 passed, 8 failed  
+* [MiscTest](#MiscTestcs-3-passed-1-failed): 3 passed, 1 failed  
+* [NavigationTest](#NavigationTestcs-5-passed-2-failed): 5 passed, 2 failed  
+* [ObjectStateAssumptionsTest](#ObjectStateAssumptionsTestcs-2-passed-1-failed): 2 passed, 1 failed  
+* [PageLoadingTest](#PageLoadingTestcs-8-passed-7-failed): 8 passed, 7 failed  
+* [PartialLinkTextMatchTest](#PartialLinkTextMatchTestcs-6-passed-0-failed): 6 passed, 0 failed  
+* [PositionAndSizeTest](#PositionAndSizeTestcs-1-passed-10-failed): 1 passed, 10 failed  
+* [SelectElementHandlingTest](#SelectElementHandlingTestcs-4-passed-0-failed): 4 passed, 0 failed  
+* [SlowLoadingPageTest](#SlowLoadingPageTestcs-2-passed-1-failed): 2 passed, 1 failed  
+* [StaleElementReferenceTest](#StaleElementReferenceTestcs-0-passed-3-failed): 0 passed, 3 failed  
+* [SvgDocumentTest](#SvgDocumentTestcs-1-passed-0-failed): 1 passed, 0 failed  
+* [SvgElementTest](#SvgElementTestcs-2-passed-0-failed): 2 passed, 0 failed  
+* [TagNameTest](#TagNameTestcs-1-passed-0-failed): 1 passed, 0 failed  
+* [TakesScreenshotTest](#TakesScreenshotTestcs-2-passed-0-failed): 2 passed, 0 failed  
+* [TargetLocatorTest](#TargetLocatorTestcs-2-passed-5-failed): 2 passed, 5 failed  
+* [TextHandlingTest](#TextHandlingTestcs-26-passed-7-failed): 26 passed, 7 failed  
+* [TextPagesTest](#TextPagesTestcs-0-passed-1-failed): 0 passed, 1 failed  
+* [TypingTest](#TypingTestcs-21-passed-18-failed): 21 passed, 18 failed  
+* [UploadTest](#UploadTestcs-0-passed-2-failed): 0 passed, 2 failed  
+* [VisibilityTest](#VisibilityTestcs-14-passed-6-failed): 14 passed, 6 failed  
+* [WebElementTest](#WebElementTestcs-5-passed-8-failed): 5 passed, 8 failed  
+* [WindowSwitchingTest](#WindowSwitchingTestcs-2-passed-8-failed): 2 passed, 8 failed  
+* [WindowTest](#WindowTestcs-0-passed-0-failed): 0 passed, 0 failed  
+* [XPathElementFindingTest](#XPathElementFindingTestcs-6-passed-10-failed): 6 passed, 10 failed  
 
 <br>
 
-* [AtomsInjectionTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/AtomsInjectionTest.cs): 1 passed, 0 failed  
+#### [AtomsInjectionTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/AtomsInjectionTest.cs): 1 passed, 0 failed  
     * Passed: InjectingAtomShouldNotTrampleOnUnderscoreGlobal  
 
 
-* [ChildrenFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ChildrenFindingTest.cs): 17 passed, 4 failed  
+#### [ChildrenFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ChildrenFindingTest.cs): 17 passed, 4 failed  
     * Passed: FindElementById  
     * Passed: FindElementByIdWhenMultipleMatchesExist  
     * FAILED: FindElementByIdWhenNoMatchInContext  
@@ -103,7 +103,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindChildrenByTagName  
 
 
-* [ClearTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClearTest.cs): 0 passed, 7 failed  
+#### [ClearTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClearTest.cs): 0 passed, 7 failed  
     * FAILED: ContentEditableAreaShouldClear  
       Expected string length 0 but was 30. Strings differ at index 0.  
 		  Expected: <string.Empty>  
@@ -140,7 +140,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [ClickScrollingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 8 passed, 5 failed  
+#### [ClickScrollingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 8 passed, 5 failed  
     * Passed: ClickingOnAnchorScrollsPage  
     * FAILED: ShouldBeAbleToClickElementInAFrameThatIsOutOfView  
       Expected: True  
@@ -172,7 +172,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldScrollToClickOnAnElementHiddenByOverflow  
 
 
-* [ClickTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickTest.cs): 20 passed, 7 failed  
+#### [ClickTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickTest.cs): 20 passed, 7 failed  
     * FAILED: CanClickAnImageMapArea  
     Condition timed out: Browser title was not 'Target Page 1'  
     * Passed: CanClickOnALinkAndFollowIt  
@@ -228,7 +228,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [CookieImplementationTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieImplementationTest.cs): 0 passed, 28 failed  
+#### [CookieImplementationTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieImplementationTest.cs): 0 passed, 28 failed  
     * FAILED: AddCookiesWithDifferentPathsThatAreRelatedToOurs  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: CannotGetCookiesWithPathDifferingOnlyInCase  
@@ -290,7 +290,7 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-* [CookieTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieTest.cs): 7 passed, 0 failed  
+#### [CookieTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieTest.cs): 7 passed, 0 failed  
     * Passed: CanCreateAWellFormedCookie  
     * Passed: CookiesShouldAllowHttpOnlyToBeSet  
     * Passed: CookiesShouldAllowSecureToBeSet  
@@ -300,7 +300,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldThrowAnExceptionWhenTheValueIsNull  
 
 
-* [CorrectEventFiringTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CorrectEventFiringTest.cs): 22 passed, 7 failed  
+#### [CorrectEventFiringTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CorrectEventFiringTest.cs): 22 passed, 7 failed  
     * FAILED: ClearingAnElementShouldCauseTheOnChangeHandlerToFire  
       Expected string length 1 but was 7. Strings differ at index 0.  
 		  Expected: " "  
@@ -362,12 +362,12 @@ Chrome 61.0.3163.100
 		  
 
 
-* [CssValueTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CssValueTest.cs): 2 passed, 0 failed  
+#### [CssValueTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CssValueTest.cs): 2 passed, 0 failed  
     * Passed: ShouldAllowInheritedStylesToBeUsed  
     * Passed: ShouldPickUpStyleOfAnElement  
 
 
-* [DriverDisposalTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverDisposalTest.cs): 6 passed, 3 failed  
+#### [DriverDisposalTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverDisposalTest.cs): 6 passed, 3 failed  
     * Passed: ShouldBeAbleToCallDisposeAfterQuit  
     * Passed: ShouldBeAbleToCallDisposeConsecutively  
     * Passed: ShouldBeAbleToCallQuitAfterCallingCloseOnOnlyOpenWindow  
@@ -384,7 +384,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [DriverElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverElementFindingTest.cs): 14 passed, 0 failed  
+#### [DriverElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverElementFindingTest.cs): 14 passed, 0 failed  
     * Passed: ShouldFindElementByClassName  
     * Passed: ShouldFindElementById  
     * Passed: ShouldFindElementByLinkText  
@@ -401,7 +401,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindElementsByXPath  
 
 
-* [ElementAttributeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementAttributeTest.cs): 28 passed, 1 failed  
+#### [ElementAttributeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementAttributeTest.cs): 28 passed, 1 failed  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_emailInput  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_textArea  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_textInput  
@@ -436,7 +436,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldTreatReadonlyAsAValue  
 
 
-* [ElementElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementElementFindingTest.cs): 14 passed, 0 failed  
+#### [ElementElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementElementFindingTest.cs): 14 passed, 0 failed  
     * Passed: ShouldFindElementByClassName  
     * Passed: ShouldFindElementById  
     * Passed: ShouldFindElementByLinkText  
@@ -453,7 +453,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindElementsByXPath  
 
 
-* [ElementEqualityTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementEqualityTest.cs): 1 passed, 3 failed  
+#### [ElementEqualityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementEqualityTest.cs): 1 passed, 3 failed  
     * Passed: DifferentElementsShouldNotBeEqual  
     * FAILED: SameElementLookedUpDifferentWaysShouldBeEqual  
       Expected: <AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter>  
@@ -469,7 +469,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [ElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementFindingTest.cs): 68 passed, 31 failed  
+#### [ElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementFindingTest.cs): 68 passed, 31 failed  
     * FAILED: AnElementFoundInADifferentFrameIsStale  
       Expected: <OpenQA.Selenium.StaleElementReferenceException>  
 		  But was:  null  
@@ -680,12 +680,12 @@ Chrome 61.0.3163.100
     * Passed: WhenFindingByNameShouldNotReturnById  
 
 
-* [ElementPropertyTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementPropertyTest.cs): 0 passed, 0 failed  
+#### [ElementPropertyTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementPropertyTest.cs): 0 passed, 0 failed  
     * Skipped: CanRetrieveTheCurrentValueOfAProperty  
     * Skipped: ShouldReturnNullWhenGettingTheValueOfAPropertyThatIsNotListed  
 
 
-* [ElementSelectingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementSelectingTest.cs): 17 passed, 0 failed  
+#### [ElementSelectingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementSelectingTest.cs): 17 passed, 0 failed  
     * Passed: ClickingDisabledSelectedCheckboxShouldBeNoop  
     * Passed: ClickingDisabledSelectedRadioButtonShouldBeNoop  
     * Passed: ClickingDisabledUnselectedCheckboxShouldBeNoop  
@@ -705,11 +705,11 @@ Chrome 61.0.3163.100
     * Passed: ShouldNotBeAbleToSelectADisabledRadioButtonDisabledWithRandomString  
 
 
-* [ErrorsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ErrorsTest.cs): 1 passed, 0 failed  
+#### [ErrorsTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ErrorsTest.cs): 1 passed, 0 failed  
     * Passed: ShouldNotGenerateErrorsWhenOpeningANewPage  
 
 
-* [ExecutingAsyncJavascriptTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingAsyncJavascriptTest.cs): 6 passed, 11 failed  
+#### [ExecutingAsyncJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingAsyncJavascriptTest.cs): 6 passed, 11 failed  
     * Skipped: IncludesAlertTextInUnhandledAlertException  
     Does not handle async alerts  
     * FAILED: ShouldBeAbleToExecuteAsynchronousScripts  
@@ -770,7 +770,7 @@ Chrome 61.0.3163.100
     Does not handle async alerts  
 
 
-* [ExecutingJavascriptTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingJavascriptTest.cs): 34 passed, 3 failed  
+#### [ExecutingJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingJavascriptTest.cs): 34 passed, 3 failed  
     * Passed: ExecutingLargeJavaScript  
     * Passed: JavascriptStringHandlingShouldWorkAsExpected  
     * Passed: PassingAndReturningADoubleShouldReturnADecimal  
@@ -821,7 +821,7 @@ Chrome 61.0.3163.100
     Reason for ignore: Failure indicates hang condition, which would break the test suite. Really needs a timeout set.  
 
 
-* [FormHandlingTests](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FormHandlingTests.cs): 14 passed, 11 failed  
+#### [FormHandlingTests.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FormHandlingTests.cs): 14 passed, 11 failed  
     * Passed: CanClickOnAnExternalImplicitSubmitButton  
     * Passed: CanClickOnAnExternalSubmitButton  
     * Passed: CanClickOnAnImplicitSubmitButton  
@@ -869,7 +869,7 @@ Chrome 61.0.3163.100
     Condition timed out: Browser title is not 'We Arrive Here'  
 
 
-* [FrameSwitchingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FrameSwitchingTest.cs): 16 passed, 19 failed  
+#### [FrameSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FrameSwitchingTest.cs): 16 passed, 19 failed  
     * Passed: ClosingTheFinalBrowserWindowShouldNotCauseAnExceptionToBeThrown  
     * FAILED: FrameSearchesShouldBeRelativeToTheCurrentlySelectedFrame  
     System.NullReferenceException : The object reference does not point to an instance of the object.  
@@ -966,7 +966,7 @@ Chrome 61.0.3163.100
     Condition timed out: Browser title was not 'Target page for issue 5237'  
 
 
-* [GetMultipleAttributeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/GetMultipleAttributeTest.cs): 5 passed, 0 failed  
+#### [GetMultipleAttributeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/GetMultipleAttributeTest.cs): 5 passed, 0 failed  
     * Passed: MultipleAttributeShouldBeNullWhenNotSet  
     * Passed: MultipleAttributeShouldBeTrueWhenSelectHasMutilpeWithoutAValue  
     * Passed: MultipleAttributeShouldBeTrueWhenSelectHasMutilpeWithValueAsBlank  
@@ -974,12 +974,12 @@ Chrome 61.0.3163.100
     * Passed: MultipleAttributeShouldBeTrueWhenSet  
 
 
-* [AppCacheTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/AppCacheTest.cs): 0 passed, 1 failed  
+#### [AppCacheTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/AppCacheTest.cs): 0 passed, 1 failed  
     * FAILED: TestAppCacheStatus  
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-* [LocalStorageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocalStorageTest.cs): 0 passed, 5 failed  
+#### [LocalStorageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocalStorageTest.cs): 0 passed, 5 failed  
     * FAILED: ClearStorage  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: GetAllStoredKeys  
@@ -992,12 +992,12 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-* [LocationContextTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocationContextTest.cs): 0 passed, 0 failed  
+#### [LocationContextTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/LocationContextTest.cs): 0 passed, 0 failed  
     * Skipped: ShouldSetAndGetLocation  
     Chrome driver does not support setting altitude value.  
 
 
-* [SessionStorageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/SessionStorageTest.cs): 0 passed, 5 failed  
+#### [SessionStorageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/HTML5/SessionStorageTest.cs): 0 passed, 5 failed  
     * FAILED: ClearStorage  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: GetAllStoredKeys  
@@ -1010,13 +1010,13 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-* [I18Test](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/I18Test.cs): 3 passed, 0 failed  
+#### [I18Test.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/I18Test.cs): 3 passed, 0 failed  
     * Passed: ShouldBeAbleToEnterHebrewTextFromLeftToRight  
     * Passed: ShouldBeAbleToEnterHebrewTextFromRightToLeft  
     * Passed: ShouldBeAbleToReadChinese  
 
 
-* [ImplicitWaitTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ImplicitWaitTest.cs): 4 passed, 3 failed  
+#### [ImplicitWaitTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ImplicitWaitTest.cs): 4 passed, 3 failed  
     * Passed: ShouldImplicitlyWaitForAnElementToBeVisibleBeforeInteracting  
     * Passed: ShouldImplicitlyWaitForASingleElement  
     * FAILED: ShouldImplicitlyWaitUntilAtLeastOneElementIsFoundWhenSearchingForMany  
@@ -1035,7 +1035,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [BasicKeyboardInterfaceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicKeyboardInterfaceTest.cs): 4 passed, 0 failed  
+#### [BasicKeyboardInterfaceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicKeyboardInterfaceTest.cs): 4 passed, 0 failed  
     * Passed: ShouldAllowBasicKeyboardInput  
     * Passed: ShouldAllowBasicKeyboardInputOnActiveElement  
     * Passed: ShouldAllowSendingKeyDownOnly  
@@ -1046,7 +1046,7 @@ Chrome 61.0.3163.100
     API not implemented in driver  
 
 
-* [BasicMouseInterfaceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicMouseInterfaceTest.cs): 11 passed, 3 failed  
+#### [BasicMouseInterfaceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicMouseInterfaceTest.cs): 11 passed, 3 failed  
     * Passed: CanMouseOverAndOutOfAnElement  
     * Passed: DraggingElementWithMouseFiresEvents  
     * Passed: MoveRelativeToBody  
@@ -1071,7 +1071,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldNotMoveToANullLocator  
 
 
-* [CombinedInputActionsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/CombinedInputActionsTest.cs): 5 passed, 5 failed  
+#### [CombinedInputActionsTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/CombinedInputActionsTest.cs): 5 passed, 5 failed  
     * Passed: CanClickOnLinks  
     * Passed: CanClickOnLinksWithAnOffset  
     * Passed: CanClickOnSuckerFishMenuItem  
@@ -1104,7 +1104,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [DragAndDropTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/DragAndDropTest.cs): 2 passed, 8 failed  
+#### [DragAndDropTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/DragAndDropTest.cs): 2 passed, 8 failed  
     * FAILED: CanDragAnElementNotVisibleInTheCurrentViewportDueToAParentOverflow  
     System.ArgumentException : MoveToElement cannot move to a null element with no offset.  
 		Parameter name: toElement  
@@ -1133,7 +1133,7 @@ Chrome 61.0.3163.100
 		Parameter name: toElement  
 
 
-* [JavascriptEnabledBrowserTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/JavascriptEnabledBrowserTest.cs): 8 passed, 8 failed  
+#### [JavascriptEnabledBrowserTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/JavascriptEnabledBrowserTest.cs): 8 passed, 8 failed  
     * FAILED: ChangeEventIsFiredAppropriatelyWhenFocusIsLost  
       Expected: "focus change blur" or "focus change blur"  
 		  But was:  "focus"  
@@ -1175,7 +1175,7 @@ Chrome 61.0.3163.100
     Condition timed out: Browser title was not 'Page3'  
 
 
-* [MiscTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 3 passed, 1 failed  
+#### [MiscTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 3 passed, 1 failed  
     * Skipped: ShouldBeAbleToGetTheSourceOfAnXmlDocument  
     * FAILED: ShouldNotHaveProblemOpeningNonExistingPage  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : Page.navigate: Cannot navigate to invalid URL  
@@ -1184,7 +1184,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldReturnTitle  
 
 
-* [NavigationTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/NavigationTest.cs): 5 passed, 2 failed  
+#### [NavigationTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/NavigationTest.cs): 5 passed, 2 failed  
     * FAILED: ShouldAcceptInvalidUrlsUsingStrings  
       Expected: True  
 		  But was:  False  
@@ -1200,14 +1200,14 @@ Chrome 61.0.3163.100
     * Passed: ShouldRefreshPage  
 
 
-* [ObjectStateAssumptionsTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ObjectStateAssumptionsTest.cs): 2 passed, 1 failed  
+#### [ObjectStateAssumptionsTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ObjectStateAssumptionsTest.cs): 2 passed, 1 failed  
     * Passed: InitializedWebDriverDoesNotThrowException  
     * FAILED: OptionsForUninitializedWebDriverDoesNotThrowException  
     System.NotImplementedException : Method or operation is not implemented.  
     * Passed: UninitializedWebDriverDoesNotThrowException  
 
 
-* [PageLoadingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PageLoadingTest.cs): 8 passed, 7 failed  
+#### [PageLoadingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PageLoadingTest.cs): 8 passed, 7 failed  
     * Passed: ShouldBeAbleToGetAFragmentOnTheCurrentPage  
     * Passed: ShouldBeAbleToLoadAPageWithFramesetsAndWaitUntilAllFramesAreLoaded  
     * FAILED: ShouldBeAbleToNavigateBackInTheBrowserHistory  
@@ -1243,7 +1243,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [PartialLinkTextMatchTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PartialLinkTextMatchTest.cs): 6 passed, 0 failed  
+#### [PartialLinkTextMatchTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PartialLinkTextMatchTest.cs): 6 passed, 0 failed  
     * Passed: DriverCanGetLinkByLinkTestIgnoringTrailingWhitespace  
     * Passed: FindMultipleElements  
     * Passed: LinkWithFormattingTags  
@@ -1252,7 +1252,7 @@ Chrome 61.0.3163.100
     * Passed: testElementCanGetLinkByLinkTestIgnoringTrailingWhitespace  
 
 
-* [PositionAndSizeTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PositionAndSizeTest.cs): 1 passed, 10 failed  
+#### [PositionAndSizeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PositionAndSizeTest.cs): 1 passed, 10 failed  
     * Passed: ShouldCorrectlyIdentifyThatAnElementHasWidthAndHeight  
     * FAILED: ShouldGetCoordinatesInViewPortOfAnElementInAFrame  
     System.NotImplementedException : Method or operation is not implemented.  
@@ -1278,14 +1278,14 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-* [SelectElementHandlingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SelectElementHandlingTest.cs): 4 passed, 0 failed  
+#### [SelectElementHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SelectElementHandlingTest.cs): 4 passed, 0 failed  
     * Passed: ShouldBeAbleToChangeTheSelectedOptionInASelect  
     * Passed: ShouldBeAbleToSelectMoreThanOneOptionFromASelectWhichAllowsMultipleChoices  
     * Passed: ShouldBePossibleToDeselectASingleOptionFromASelectWhichAllowsMultipleChoices  
     * Passed: ShouldSelectFirstOptionByDefaultIfNoneIsSelected  
 
 
-* [SlowLoadingPageTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 2 passed, 1 failed  
+#### [SlowLoadingPageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 2 passed, 1 failed  
     * FAILED: RefreshShouldBlockUntilPageLoads  
       Expected: less than or equal to 0.063003299999999998d  
 		  But was:  3.0d  
@@ -1294,7 +1294,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldBlockUntilPageLoads  
 
 
-* [StaleElementReferenceTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 0 passed, 3 failed  
+#### [StaleElementReferenceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 0 passed, 3 failed  
     * FAILED: OldPage  
       Expected: <OpenQA.Selenium.StaleElementReferenceException>  
 		  But was:  null  
@@ -1314,27 +1314,27 @@ Chrome 61.0.3163.100
 		  
 
 
-* [SvgDocumentTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgDocumentTest.cs): 1 passed, 0 failed  
+#### [SvgDocumentTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgDocumentTest.cs): 1 passed, 0 failed  
     * Skipped: ClickOnSvgElement  
     Test not supported in Chrome yet  
     * Passed: ExecuteScriptInSvgDocument  
 
 
-* [SvgElementTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgElementTest.cs): 2 passed, 0 failed  
+#### [SvgElementTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SvgElementTest.cs): 2 passed, 0 failed  
     * Passed: ShouldClickOnGraphTextElements  
     * Passed: ShouldClickOnGraphVisualElements  
 
 
-* [TagNameTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TagNameTest.cs): 1 passed, 0 failed  
+#### [TagNameTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TagNameTest.cs): 1 passed, 0 failed  
     * Passed: ShouldReturnInput  
 
 
-* [TakesScreenshotTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TakesScreenshotTest.cs): 2 passed, 0 failed  
+#### [TakesScreenshotTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TakesScreenshotTest.cs): 2 passed, 0 failed  
     * Passed: CaptureToBase64  
     * Passed: ShouldTakeScreenshotsOfThePage  
 
 
-* [TargetLocatorTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TargetLocatorTest.cs): 2 passed, 5 failed  
+#### [TargetLocatorTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TargetLocatorTest.cs): 2 passed, 5 failed  
     * FAILED: ShouldSwitchToFrameByIndexAndBackToDefaultContent  
     System.NullReferenceException : The object reference does not point to an instance of the object.  
     * FAILED: ShouldSwitchToFrameByNameAndBackToDefaultContent  
@@ -1363,7 +1363,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [TextHandlingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 26 passed, 7 failed  
+#### [TextHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 26 passed, 7 failed  
     * Passed: GetTextWithLineBreakForInlineElement  
     * Passed: HavingInlineElementsShouldNotAffectHowTextIsReturned  
     * Passed: ReadALargeAmountOfData  
@@ -1432,7 +1432,7 @@ Chrome 61.0.3163.100
     * Passed: TextOfATextAreaShouldBeEqualToItsDefaultTextEvenAfterTyping  
 
 
-* [TextPagesTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextPagesTest.cs): 0 passed, 1 failed  
+#### [TextPagesTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextPagesTest.cs): 0 passed, 1 failed  
     * FAILED: FindingAnElementOnAPlainTextPageWillNeverWork  
       Expected: <OpenQA.Selenium.NoSuchElementException>  
 		  But was:  null  
@@ -1443,7 +1443,7 @@ Chrome 61.0.3163.100
     Chrome allows addition of cookie on text pages  
 
 
-* [TypingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TypingTest.cs): 21 passed, 18 failed  
+#### [TypingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TypingTest.cs): 21 passed, 18 failed  
     * FAILED: AllPrintableKeys  
       Text should contain ' up: 16'. Actual text: press: 33 press: 34 press: 35 press: 36 press: 37 press: 38 press: 39 press: 40 press: 41 press: 42 press: 43 press: 44 press: 45 press: 46 press: 47 press: 48 press: 49 press: 50 press: 51 press: 52 press: 53 press: 54 press: 55 press: 56 press: 57 press: 58 press: 59 press: 60 press: 61 press: 62 press: 63 press: 64 press: 32 press: 65 press: 66 press: 67 press: 68 press: 69 press: 70 press: 71 press: 72 press: 73 press: 74 press: 75 press: 76 press: 77 press: 78 press: 79 press: 80 press: 81 press: 82 press: 83 press: 84 press: 85 press: 86 press: 87 press: 88 press: 89 press: 90 press: 32 press: 91 press: 92 press: 93 press: 94 press: 95 press: 96 press: 97 press: 98 press: 99 press: 100 press: 101 press: 102 press: 103 press: 104 press: 105 press: 106 press: 107 press: 108 press: 109 press: 110 press: 111 press: 112 press: 113 press: 114 press: 115 press: 116 press: 117 press: 118 press: 119 press: 120 press: 121 press: 122 press: 123 press: 124 press: 125 press: 126  
 		  Expected: True  
@@ -1580,7 +1580,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [UploadTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/UploadTest.cs): 0 passed, 2 failed  
+#### [UploadTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/UploadTest.cs): 0 passed, 2 failed  
     * FAILED: ShouldAllowFileUploading  
     Condition timed out: Page source is: <!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml"><head>  
 		  <title>Upload Form</title>  
@@ -1692,7 +1692,7 @@ Chrome 61.0.3163.100
 		</body></html>  
 
 
-* [VisibilityTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/VisibilityTest.cs): 14 passed, 6 failed  
+#### [VisibilityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/VisibilityTest.cs): 14 passed, 6 failed  
     * Passed: CorrectlyDetectMapElementsAreShown  
     * Skipped: ElementHiddenByOverflowXIsNotVisible  
     * Skipped: ElementHiddenByOverflowYIsNotVisible  
@@ -1735,7 +1735,7 @@ Chrome 61.0.3163.100
     * Passed: ZeroSizedDivIsShownIfDescendantHasSize  
 
 
-* [WebElementTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WebElementTest.cs): 5 passed, 8 failed  
+#### [WebElementTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WebElementTest.cs): 5 passed, 8 failed  
     * Passed: ElementShouldImplementWrapsDriver  
     * FAILED: ElementShouldReturnOriginDriver  
     System.NotImplementedException : Method or operation is not implemented.  
@@ -1781,7 +1781,7 @@ Chrome 61.0.3163.100
 		  
 
 
-* [WindowSwitchingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowSwitchingTest.cs): 2 passed, 8 failed  
+#### [WindowSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowSwitchingTest.cs): 2 passed, 8 failed  
     * FAILED: CanCallGetWindowHandlesAfterClosingAWindow  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: CanCloseWindowWhenMultipleWindowsAreOpen  
@@ -1815,7 +1815,7 @@ Chrome 61.0.3163.100
     * Skipped: ShouldThrowNoSuchWindowExceptionOnAnyOperationIfAWindowIsClosed  
 
 
-* [WindowTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowTest.cs): 0 passed, 0 failed  
+#### [WindowTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowTest.cs): 0 passed, 0 failed  
     * Skipped: ShouldBeAbleToFullScreenTheCurrentWindow  
     OneTimeSetUp: Not implemented in driver  
     * Skipped: ShouldBeAbleToGetThePositionOfTheCurrentWindow  
@@ -1836,7 +1836,7 @@ Chrome 61.0.3163.100
     OneTimeSetUp: Not implemented in driver  
 
 
-* [XPathElementFindingTest](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 6 passed, 10 failed  
+#### [XPathElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 6 passed, 10 failed  
     * Passed: ShouldBeAbleToFindManyElementsRepeatedlyByXPath  
     * Passed: ShouldBeAbleToIdentifyElementsByClass  
     * Passed: ShouldBeAbleToSearchForMultipleAttributes  
@@ -1883,6 +1883,5 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.InvalidSelectorException>  
 		  But was:  null  
 		  
-
 
 
