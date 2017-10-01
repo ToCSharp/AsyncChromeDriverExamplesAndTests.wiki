@@ -2,68 +2,69 @@
 
 Unit Tests from Selenuim run through [SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter) -> [SyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver/tree/master/AsyncWebDriver/SyncWrapper) -> [AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) -> [AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver)  
   
-[AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver) 0.2.6  
-[AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) 1.2.8  
+[AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver) 0.2.8    
+[AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) 1.2.10  
+[AsyncChromeDriver.SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncChromeDriver.SeleniumAdapter) 0.1.3  
 Chrome 61.0.3163.100  
   <br>
   
 * [AtomsInjectionTest](#atomsinjectiontestcs-1-passed-0-failed): 1 passed, 0 failed  
-* [ChildrenFindingTest](#childrenfindingtestcs-17-passed-4-failed): 17 passed, 4 failed  
-* [ClearTest](#cleartestcs-0-passed-7-failed): 0 passed, 7 failed  
-* [ClickScrollingTest](#clickscrollingtestcs-8-passed-5-failed): 8 passed, 5 failed  
-* [ClickTest](#clicktestcs-20-passed-7-failed): 20 passed, 7 failed  
+* [ChildrenFindingTest](#childrenfindingtestcs-21-passed-0-failed): 21 passed, 0 failed  
+* [ClearTest](#cleartestcs-3-passed-4-failed): 3 passed, 4 failed  
+* [ClickScrollingTest](#clickscrollingtestcs-7-passed-6-failed): 7 passed, 6 failed  
+* [ClickTest](#clicktestcs-19-passed-8-failed): 19 passed, 8 failed  
 * [CookieImplementationTest](#cookieimplementationtestcs-0-passed-28-failed): 0 passed, 28 failed  
 * [CookieTest](#cookietestcs-7-passed-0-failed): 7 passed, 0 failed  
-* [CorrectEventFiringTest](#correcteventfiringtestcs-22-passed-7-failed): 22 passed, 7 failed  
+* [CorrectEventFiringTest](#correcteventfiringtestcs-23-passed-6-failed): 23 passed, 6 failed  
 * [CssValueTest](#cssvaluetestcs-2-passed-0-failed): 2 passed, 0 failed  
-* [DriverDisposalTest](#driverdisposaltestcs-6-passed-3-failed): 6 passed, 3 failed  
+* [DriverDisposalTest](#driverdisposaltestcs-7-passed-2-failed): 7 passed, 2 failed  
 * [DriverElementFindingTest](#driverelementfindingtestcs-14-passed-0-failed): 14 passed, 0 failed  
-* [ElementAttributeTest](#elementattributetestcs-28-passed-1-failed): 28 passed, 1 failed  
+* [ElementAttributeTest](#elementattributetestcs-29-passed-0-failed): 29 passed, 0 failed  
 * [ElementElementFindingTest](#elementelementfindingtestcs-14-passed-0-failed): 14 passed, 0 failed  
-* [ElementEqualityTest](#elementequalitytestcs-1-passed-3-failed): 1 passed, 3 failed  
-* [ElementFindingTest](#elementfindingtestcs-68-passed-31-failed): 68 passed, 31 failed  
+* [ElementEqualityTest](#elementequalitytestcs-4-passed-0-failed): 4 passed, 0 failed  
+* [ElementFindingTest](#elementfindingtestcs-98-passed-1-failed): 98 passed, 1 failed  
 * [ElementPropertyTest](#elementpropertytestcs-0-passed-0-failed): 0 passed, 0 failed  
-* [ElementSelectingTest](#elementselectingtestcs-17-passed-0-failed): 17 passed, 0 failed  
+* [ElementSelectingTest](#elementselectingtestcs-16-passed-1-failed): 16 passed, 1 failed  
 * [ErrorsTest](#errorstestcs-1-passed-0-failed): 1 passed, 0 failed  
-* [ExecutingAsyncJavascriptTest](#executingasyncjavascripttestcs-6-passed-11-failed): 6 passed, 11 failed  
-* [ExecutingJavascriptTest](#executingjavascripttestcs-34-passed-3-failed): 34 passed, 3 failed  
-* [FormHandlingTests](#formhandlingtestscs-14-passed-11-failed): 14 passed, 11 failed  
-* [FrameSwitchingTest](#frameswitchingtestcs-16-passed-19-failed): 16 passed, 19 failed  
+* [ExecutingAsyncJavascriptTest](#executingasyncjavascripttestcs-11-passed-6-failed): 11 passed, 6 failed  
+* [ExecutingJavascriptTest](#executingjavascripttestcs-36-passed-1-failed): 36 passed, 1 failed  
+* [FormHandlingTests](#formhandlingtestscs-12-passed-13-failed): 12 passed, 13 failed  
+* [FrameSwitchingTest](#frameswitchingtestcs-18-passed-17-failed): 18 passed, 17 failed  
 * [GetMultipleAttributeTest](#getmultipleattributetestcs-5-passed-0-failed): 5 passed, 0 failed  
 * [AppCacheTest](#appcachetestcs-0-passed-1-failed): 0 passed, 1 failed  
 * [LocalStorageTest](#localstoragetestcs-0-passed-5-failed): 0 passed, 5 failed  
 * [LocationContextTest](#locationcontexttestcs-0-passed-0-failed): 0 passed, 0 failed  
 * [SessionStorageTest](#sessionstoragetestcs-0-passed-5-failed): 0 passed, 5 failed  
-* [I18Test](#i18testcs-3-passed-0-failed): 3 passed, 0 failed  
-* [ImplicitWaitTest](#implicitwaittestcs-4-passed-3-failed): 4 passed, 3 failed  
-* [BasicKeyboardInterfaceTest](#basickeyboardinterfacetestcs-4-passed-0-failed): 4 passed, 0 failed  
+* [I18Test](#i18testcs-2-passed-1-failed): 2 passed, 1 failed  
+* [ImplicitWaitTest](#implicitwaittestcs-3-passed-4-failed): 3 passed, 4 failed  
+* [BasicKeyboardInterfaceTest](#basickeyboardinterfacetestcs-3-passed-1-failed): 3 passed, 1 failed  
 * [BasicMouseInterfaceTest](#basicmouseinterfacetestcs-11-passed-3-failed): 11 passed, 3 failed  
 * [CombinedInputActionsTest](#combinedinputactionstestcs-5-passed-5-failed): 5 passed, 5 failed  
 * [DragAndDropTest](#draganddroptestcs-2-passed-8-failed): 2 passed, 8 failed  
 * [JavascriptEnabledBrowserTest](#javascriptenabledbrowsertestcs-8-passed-8-failed): 8 passed, 8 failed  
-* [MiscTest](#misctestcs-3-passed-1-failed): 3 passed, 1 failed  
+* [MiscTest](#misctestcs-2-passed-2-failed): 2 passed, 2 failed  
 * [NavigationTest](#navigationtestcs-5-passed-2-failed): 5 passed, 2 failed  
 * [ObjectStateAssumptionsTest](#objectstateassumptionstestcs-2-passed-1-failed): 2 passed, 1 failed  
-* [PageLoadingTest](#pageloadingtestcs-8-passed-7-failed): 8 passed, 7 failed  
+* [PageLoadingTest](#pageloadingtestcs-12-passed-3-failed): 12 passed, 3 failed  
 * [PartialLinkTextMatchTest](#partiallinktextmatchtestcs-6-passed-0-failed): 6 passed, 0 failed  
 * [PositionAndSizeTest](#positionandsizetestcs-1-passed-10-failed): 1 passed, 10 failed  
-* [SelectElementHandlingTest](#selectelementhandlingtestcs-4-passed-0-failed): 4 passed, 0 failed  
+* [SelectElementHandlingTest](#selectelementhandlingtestcs-0-passed-4-failed): 0 passed, 4 failed  
 * [SlowLoadingPageTest](#slowloadingpagetestcs-2-passed-1-failed): 2 passed, 1 failed  
-* [StaleElementReferenceTest](#staleelementreferencetestcs-0-passed-3-failed): 0 passed, 3 failed  
+* [StaleElementReferenceTest](#staleelementreferencetestcs-2-passed-1-failed): 2 passed, 1 failed  
 * [SvgDocumentTest](#svgdocumenttestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [SvgElementTest](#svgelementtestcs-2-passed-0-failed): 2 passed, 0 failed  
 * [TagNameTest](#tagnametestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [TakesScreenshotTest](#takesscreenshottestcs-2-passed-0-failed): 2 passed, 0 failed  
-* [TargetLocatorTest](#targetlocatortestcs-2-passed-5-failed): 2 passed, 5 failed  
-* [TextHandlingTest](#texthandlingtestcs-26-passed-7-failed): 26 passed, 7 failed  
-* [TextPagesTest](#textpagestestcs-0-passed-1-failed): 0 passed, 1 failed  
+* [TargetLocatorTest](#targetlocatortestcs-4-passed-3-failed): 4 passed, 3 failed  
+* [TextHandlingTest](#texthandlingtestcs-25-passed-8-failed): 25 passed, 8 failed  
+* [TextPagesTest](#textpagestestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [TypingTest](#typingtestcs-21-passed-18-failed): 21 passed, 18 failed  
 * [UploadTest](#uploadtestcs-0-passed-2-failed): 0 passed, 2 failed  
-* [VisibilityTest](#visibilitytestcs-14-passed-6-failed): 14 passed, 6 failed  
-* [WebElementTest](#webelementtestcs-5-passed-8-failed): 5 passed, 8 failed  
-* [WindowSwitchingTest](#windowswitchingtestcs-2-passed-8-failed): 2 passed, 8 failed  
+* [VisibilityTest](#visibilitytestcs-13-passed-7-failed): 13 passed, 7 failed  
+* [WebElementTest](#webelementtestcs-12-passed-1-failed): 12 passed, 1 failed  
+* [WindowSwitchingTest](#windowswitchingtestcs-1-passed-9-failed): 1 passed, 9 failed  
 * [WindowTest](#windowtestcs-0-passed-0-failed): 0 passed, 0 failed  
-* [XPathElementFindingTest](#xpathelementfindingtestcs-6-passed-10-failed): 6 passed, 10 failed  
+* [XPathElementFindingTest](#xpathelementfindingtestcs-15-passed-1-failed): 15 passed, 1 failed  
 
 <br>
 
@@ -71,20 +72,14 @@ Chrome 61.0.3163.100
     * Passed: InjectingAtomShouldNotTrampleOnUnderscoreGlobal  
 
 
-#### [ChildrenFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ChildrenFindingTest.cs): 17 passed, 4 failed  
+#### [ChildrenFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ChildrenFindingTest.cs): 21 passed, 0 failed  
     * Passed: FindElementById  
     * Passed: FindElementByIdWhenMultipleMatchesExist  
-    * FAILED: FindElementByIdWhenNoMatchInContext  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: FindElementByIdWhenNoMatchInContext  
     * Passed: FindElementByLinkText  
     * Passed: FindElementByName  
     * Passed: FindElementByXPath  
-    * FAILED: FindElementByXPathWhenNoMatch  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: FindElementByXPathWhenNoMatch  
     * Passed: FindElementsById  
     * Passed: FindElementsByLinkTest  
     * Passed: FindElementsByLinkText  
@@ -93,25 +88,16 @@ Chrome 61.0.3163.100
     * Passed: FindElementsByXPathWhenNoMatch  
     * Passed: FindingDotSlashElementsOnElementByXPathShouldFindNotTopLevelElements  
     * Passed: FindingElementsOnElementByXPathShouldFindTopLevelElements  
-    * FAILED: ShouldBeAbleToFindAnElementByCssSelector  
-    Zu.AsyncWebDriver.NoSuchElementException : An exception of type "Zu.AsyncWebDriver.NoSuchElementException".  
-    * FAILED: ShouldBeAbleToFindAnElementsByCssSelector  
-      Expected: 2  
-		  But was:  0  
-		  
+    * Passed: ShouldBeAbleToFindAnElementByCssSelector  
+    * Passed: ShouldBeAbleToFindAnElementsByCssSelector  
     * Passed: ShouldFindChildElementsByClassName  
     * Passed: ShouldFindChildElementsByTagName  
     * Passed: ShouldFindChildrenByClassName  
     * Passed: ShouldFindChildrenByTagName  
 
 
-#### [ClearTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClearTest.cs): 0 passed, 7 failed  
-    * FAILED: ContentEditableAreaShouldClear  
-      Expected string length 0 but was 30. Strings differ at index 0.  
-		  Expected: <string.Empty>  
-		  But was:  "This\nis a\ncontentEditable area"  
-		  -----------^  
-		  
+#### [ClearTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClearTest.cs): 3 passed, 4 failed  
+    * Passed: ContentEditableAreaShouldClear  
     * FAILED: TextAreaShouldNotClearWhenDisabled  
       Expected: <OpenQA.Selenium.InvalidElementStateException>  
 		  But was:  null  
@@ -128,34 +114,19 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.InvalidElementStateException>  
 		  But was:  null  
 		  
-    * FAILED: WritableTextAreaShouldClear  
-      Expected string length 0 but was 59. Strings differ at index 0.  
-		  Expected: <string.Empty>  
-		  But was:  "This is a sample text area which is supposed to be cleared\n"  
-		  -----------^  
-		  
-    * FAILED: WritableTextInputShouldClear  
-      Expected string length 0 but was 4. Strings differ at index 0.  
-		  Expected: <string.Empty>  
-		  But was:  "Test"  
-		  -----------^  
-		  
+    * Passed: WritableTextAreaShouldClear  
+    * Passed: WritableTextInputShouldClear  
 
 
-#### [ClickScrollingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 8 passed, 5 failed  
-    * Passed: ClickingOnAnchorScrollsPage  
+#### [ClickScrollingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 7 passed, 6 failed  
+    * FAILED: ClickingOnAnchorScrollsPage  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickElementInAFrameThatIsOutOfView  
-      Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickElementThatIsOutOfViewInAFrame  
-      Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickElementThatIsOutOfViewInAFrameThatIsOutOfView  
-      Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickElementThatIsOutOfViewInANestedFrame  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
     * FAILED: ShouldBeAbleToClickElementThatIsOutOfViewInANestedFrameThatIsOutOfView  
@@ -174,18 +145,15 @@ Chrome 61.0.3163.100
     * Passed: ShouldScrollToClickOnAnElementHiddenByOverflow  
 
 
-#### [ClickTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickTest.cs): 20 passed, 7 failed  
+#### [ClickTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickTest.cs): 19 passed, 8 failed  
     * FAILED: CanClickAnImageMapArea  
-    Condition timed out: Browser title was not 'Target Page 1'  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Passed: CanClickOnALinkAndFollowIt  
     * Passed: CanClickOnALinkThatContainsEmbeddedBlockElements  
     * Passed: CanClickOnALinkThatContainsTextWrappedInASpan  
     * Passed: CanClickOnALinkThatOverflowsAndFollowIt  
     * FAILED: CanClickOnALinkThatUpdatesAnotherFrame  
-      Target did not reload  
-		  Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: CanClickOnALinkWithEnclosedImage  
     * Passed: CanClickOnAnAnchorAndNotReloadThePage  
     * Passed: CanClickOnAnElementEnclosedInALink  
@@ -194,22 +162,17 @@ Chrome 61.0.3163.100
     * Passed: ClickingLabelShouldSetCheckbox  
     * Passed: ClicksASurroundingStrongTag  
     * FAILED: ElementsFoundByJsCanLoadUpdatesInAnotherFrame  
-      Target did not reload  
-		  Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: JsLocatedElementsCanUpdateFramesIfFoundSomehowElse  
-      Target did not reload  
-		  Expected: True  
-		  But was:  False  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: ShouldBeAbleToClickLinkContainingLineBreak  
     * Passed: ShouldBeAbleToClickOnALinkThatWrapsToTheNextLine  
     * FAILED: ShouldBeAbleToClickOnAnElementGreaterThanTwoViewports  
-    Condition timed out: Browser title was not 'clicks'  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Skipped: ShouldBeAbleToClickOnAnElementInFrameGreaterThanTwoViewports  
     Fails on Chrome  
-    * Passed: ShouldBeAbleToClickOnAnElementInTheViewport  
+    * FAILED: ShouldBeAbleToClickOnAnElementInTheViewport  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Skipped: ShouldBeAbleToClickOnAPartiallyOverlappedLinkThatWrapsToTheNextLine  
     * Passed: ShouldBeAbleToClickOnASpanThatWrapsToTheNextLine  
     * Passed: ShouldBeAbleToClickOnLinkInAbsolutelyPositionedFooter  
@@ -218,16 +181,11 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToClickOnRightToLeftLanguageLink  
     * Passed: ShouldClickOnFirstBoundingClientRectWithNonZeroSize  
     * FAILED: ShouldOnlyFollowHrefOnce  
-    System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
+    System.NotImplementedException : Method or operation is not implemented.  
     * Skipped: ShouldSetRelatedTargetForMouseOut  
     Ignored for all browsers  
     * FAILED: ShouldSetRelatedTargetForMouseOver  
-      Expected string length 20 but was 1. Strings differ at index 0.  
-		  Expected: "parent matches? true"  
-		  But was:  " "  
-		  -----------^  
-		  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
 
 
 #### [CookieImplementationTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CookieImplementationTest.cs): 0 passed, 28 failed  
@@ -302,13 +260,8 @@ Chrome 61.0.3163.100
     * Passed: ShouldThrowAnExceptionWhenTheValueIsNull  
 
 
-#### [CorrectEventFiringTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CorrectEventFiringTest.cs): 22 passed, 7 failed  
-    * FAILED: ClearingAnElementShouldCauseTheOnChangeHandlerToFire  
-      Expected string length 1 but was 7. Strings differ at index 0.  
-		  Expected: " "  
-		  But was:  "Cleared"  
-		  -----------^  
-		  
+#### [CorrectEventFiringTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CorrectEventFiringTest.cs): 23 passed, 6 failed  
+    * Passed: ClearingAnElementShouldCauseTheOnChangeHandlerToFire  
     * FAILED: ClickAnElementThatDisappear  
       Expected: True  
 		  But was:  False  
@@ -316,7 +269,11 @@ Chrome 61.0.3163.100
     * Passed: ClickEventsShouldBubble  
     * FAILED: ClickOverlappingElements  
       Expected: <OpenQA.Selenium.WebDriverException>  
-		  But was:  null  
+		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
+		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in OpenQA.Selenium.CorrectEventFiringTest.<ClickOverlappingElements>b__27_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\CorrectEventFiringTest.cs:line 391  
+		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * Skipped: ClickPartiallyOverlappingElements  
     * Passed: MouseEventsShouldBubbleUpToContainingElements  
@@ -326,8 +283,10 @@ Chrome 61.0.3163.100
     * Passed: SendingKeysToAnotherElementShouldCauseTheBlurEventToFire  
     * Passed: ShouldEmitClickEventWhenClickingOnATextInputElement  
     * Passed: ShouldEmitOnChangeEventsWhenChangingTheStateOfACheckbox  
-    * Passed: ShouldEmitOnChangeEventsWhenSelectingElements  
-    * Passed: ShouldEmitOnClickEventsWhenSelectingElements  
+    * FAILED: ShouldEmitOnChangeEventsWhenSelectingElements  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
+    * FAILED: ShouldEmitOnClickEventsWhenSelectingElements  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
     * Passed: ShouldFireClickEventWhenClicking  
     * Passed: ShouldFireEventsInTheRightOrder  
     * Passed: ShouldFireFocusEventWhenClicking  
@@ -339,29 +298,14 @@ Chrome 61.0.3163.100
     * Passed: ShouldIssueClickEvents  
     * Passed: ShouldIssueMouseDownEvents  
     * Passed: ShouldIssueMouseUpEvents  
-    * Passed: ShouldNotThrowIfEventHandlerThrows  
+    * FAILED: ShouldNotThrowIfEventHandlerThrows  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Passed: ShouldReportTheXAndYCoordinatesWhenClicking  
-    * FAILED: SubmittingFormFromFormElementShouldFireOnSubmitForThatForm  
-      No form-onsubmit fired:    
-		  Expected: True  
-		  But was:  False  
-		  
-    * FAILED: SubmittingFormFromFormInputSubmitElementShouldFireOnSubmitForThatForm  
-      No form-onsubmit fired:    
-		  Expected: True  
-		  But was:  False  
-		  
-    * FAILED: SubmittingFormFromFormInputTextElementShouldFireOnSubmitForThatFormAndNotClickOnThatInput  
-      No form-onsubmit fired:    
-		  Expected: True  
-		  But was:  False  
-		  
+    * Passed: SubmittingFormFromFormElementShouldFireOnSubmitForThatForm  
+    * Passed: SubmittingFormFromFormInputSubmitElementShouldFireOnSubmitForThatForm  
+    * Passed: SubmittingFormFromFormInputTextElementShouldFireOnSubmitForThatFormAndNotClickOnThatInput  
     * FAILED: UploadingFileShouldFireOnChangeEvent  
-      Expected string length 7 but was 0. Strings differ at index 0.  
-		  Expected: "changed"  
-		  But was:  <string.Empty>  
-		  -----------^  
-		  
+    System.NotImplementedException : Method or operation is not implemented.  
 
 
 #### [CssValueTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/CssValueTest.cs): 2 passed, 0 failed  
@@ -369,7 +313,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldPickUpStyleOfAnElement  
 
 
-#### [DriverDisposalTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverDisposalTest.cs): 6 passed, 3 failed  
+#### [DriverDisposalTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverDisposalTest.cs): 7 passed, 2 failed  
     * Passed: ShouldBeAbleToCallDisposeAfterQuit  
     * Passed: ShouldBeAbleToCallDisposeConsecutively  
     * Passed: ShouldBeAbleToCallQuitAfterCallingCloseOnOnlyOpenWindow  
@@ -377,13 +321,10 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToDisposeOfDriver  
     * Passed: ShouldBeAbleToStartNewDriverAfterCallingCloseOnOnlyOpenWindow  
     * FAILED: ShouldNotBeAbleToCallDriverMethodAfterCallingCloseOnOnlyOpenWindow  
-    Should not be able to access Url property after close of only open window  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * FAILED: ShouldNotBeAbleToCallDriverMethodAfterCallingQuit  
-    Should not be able to access Url property after close of only open window  
-    * FAILED: ShouldOpenAndCloseBrowserRepeatedly  
-      Expected: "Hello WebDriver"  
-		  But was:  null  
-		  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * Passed: ShouldOpenAndCloseBrowserRepeatedly  
 
 
 #### [DriverElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/DriverElementFindingTest.cs): 14 passed, 0 failed  
@@ -403,7 +344,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindElementsByXPath  
 
 
-#### [ElementAttributeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementAttributeTest.cs): 28 passed, 1 failed  
+#### [ElementAttributeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementAttributeTest.cs): 29 passed, 0 failed  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_emailInput  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_textArea  
     * Passed: CanRetrieveTheCurrentValueOfATextFormField_textInput  
@@ -433,8 +374,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldReturnValueOfClassAttributeOfAnElement  
     * Passed: ShouldReturnValueOfClassAttributeOfAnElementAfterSwitchingIFrame  
     * Passed: ShouldReturnValueOfOnClickAttribute  
-    * FAILED: ShouldThrowExceptionIfSendingKeysToElementDisabledUsingRandomDisabledStrings  
-    Should have thrown exception  
+    * Passed: ShouldThrowExceptionIfSendingKeysToElementDisabledUsingRandomDisabledStrings  
     * Passed: ShouldTreatReadonlyAsAValue  
 
 
@@ -455,31 +395,16 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindElementsByXPath  
 
 
-#### [ElementEqualityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementEqualityTest.cs): 1 passed, 3 failed  
+#### [ElementEqualityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementEqualityTest.cs): 4 passed, 0 failed  
     * Passed: DifferentElementsShouldNotBeEqual  
-    * FAILED: SameElementLookedUpDifferentWaysShouldBeEqual  
-      Expected: <AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter>  
-		  But was:  <AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter>  
-		  
-    * FAILED: SameElementLookedUpDifferentWaysUsingFindElementShouldHaveSameHashCode  
-      Expected: 9997455  
-		  But was:  31606547  
-		  
-    * FAILED: SameElementLookedUpDifferentWaysUsingFindElementsShouldHaveSameHashCode  
-      Expected: 17785081  
-		  But was:  27273971  
-		  
+    * Passed: SameElementLookedUpDifferentWaysShouldBeEqual  
+    * Passed: SameElementLookedUpDifferentWaysUsingFindElementShouldHaveSameHashCode  
+    * Passed: SameElementLookedUpDifferentWaysUsingFindElementsShouldHaveSameHashCode  
 
 
-#### [ElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementFindingTest.cs): 68 passed, 31 failed  
-    * FAILED: AnElementFoundInADifferentFrameIsStale  
-      Expected: <OpenQA.Selenium.StaleElementReferenceException>  
-		  But was:  null  
-		  
-    * FAILED: AnElementFoundInADifferentFrameViaJsCanBeUsed  
-      Expected: <AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter>  
-		  But was:  <AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter>  
-		  
+#### [ElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementFindingTest.cs): 98 passed, 1 failed  
+    * Passed: AnElementFoundInADifferentFrameIsStale  
+    * Passed: AnElementFoundInADifferentFrameViaJsCanBeUsed  
     * Passed: DriverCanGetLinkByLinkTestIgnoringTrailingWhitespace  
     * Passed: DriverShouldBeAbleToFindElementsAfterLoadingMoreThanOnePageAtATime  
     * Passed: FindingALinkByXpathShouldLocateAnElementWithTheGivenText  
@@ -490,34 +415,16 @@ Chrome 61.0.3163.100
     Throws WebDriverException  
     * Skipped: FindingASingleElementByEmptyCssSelectorShouldThrow  
     Throws WebDriverException  
-    * FAILED: FindingASingleElementByEmptyIdShouldThrow  
-      Expected: instance of <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: FindingASingleElementByEmptyNameShouldThrow  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: FindingASingleElementByEmptyTagNameShouldThrow  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: FindingASingleElementByIdWithSpaceShouldThrow  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: FindingASingleElementByEmptyIdShouldThrow  
+    * Passed: FindingASingleElementByEmptyNameShouldThrow  
+    * Passed: FindingASingleElementByEmptyTagNameShouldThrow  
+    * Passed: FindingASingleElementByIdWithSpaceShouldThrow  
     * Skipped: FindingASingleElementByInvalidClassNameShouldThrow  
     Throws WebDriverException  
     * Skipped: FindingASingleElementByInvalidCssSelectorShouldThrow  
     Throws InvalidElementStateException  
-    * FAILED: FindingASingleElementByNameWithSpaceShouldThrow  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: FindingASingleElementByTagNameWithSpaceShouldThrow  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: FindingASingleElementByNameWithSpaceShouldThrow  
+    * Passed: FindingASingleElementByTagNameWithSpaceShouldThrow  
     * Passed: FindingByCssShouldNotIncludeParentElementIfSameTagType  
     * Passed: FindingByTagNameShouldNotIncludeParentElementIfSameTagType  
     * Passed: FindingByXPathShouldNotIncludeParentElementIfSameTagType  
@@ -529,10 +436,7 @@ Chrome 61.0.3163.100
     Throws WebDriverException  
     * Passed: FindingMultipleElementsByEmptyIdShouldThrow  
     * Passed: FindingMultipleElementsByEmptyNameShouldThrow  
-    * FAILED: FindingMultipleElementsByEmptyTagNameShouldThrow  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
+    * Passed: FindingMultipleElementsByEmptyTagNameShouldThrow  
     * Passed: FindingMultipleElementsByIdWithSpaceShouldThrow  
     * Skipped: FindingMultipleElementsByInvalidClassNameShouldThrow  
     Throws WebDriverException  
@@ -543,9 +447,7 @@ Chrome 61.0.3163.100
     * Passed: FindsByLinkTextOnXhtmlPage  
     * Passed: LinkWithFormattingTags  
     * FAILED: RemovingAnElementDynamicallyFromTheDomShouldCauseAStaleRefException  
-      Expected: <OpenQA.Selenium.StaleElementReferenceException>  
-		  But was:  null  
-		  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Passed: ReturnAnEmptyListWhenThereAreNoChildrenOfANode  
     * Passed: ShouldBeAbleToClickOnLinkIdentifiedById  
     * Passed: ShouldBeAbleToClickOnLinkIdentifiedByText  
@@ -565,10 +467,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToFindASingleElementByPartialLinkText  
     * Passed: ShouldBeAbleToFindASingleElementByTagName  
     * Passed: ShouldBeAbleToFindASingleElementByXPath  
-    * FAILED: ShouldBeAbleToFindChildrenOfANode  
-      Expected: 1  
-		  But was:  3  
-		  
+    * Passed: ShouldBeAbleToFindChildrenOfANode  
     * Passed: ShouldBeAbleToFindManyElementsRepeatedlyByXPath  
     * Passed: ShouldBeAbleToFindMultipleElementsByClassName  
     * Passed: ShouldBeAbleToFindMultipleElementsByCompoundCssSelector  
@@ -586,10 +485,8 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindElementByClassWhenItIsTheFirstNameAmongMany  
     * Passed: ShouldFindElementByClassWhenItIsTheLastNameAmongMany  
     * Passed: ShouldFindElementByClassWhenItsNameIsSurroundedByWhitespace  
-    * FAILED: ShouldFindElementByLinkTextContainingBackslash  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
-    * FAILED: ShouldFindElementByLinkTextContainingDoubleQuote  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * Passed: ShouldFindElementByLinkTextContainingBackslash  
+    * Passed: ShouldFindElementByLinkTextContainingDoubleQuote  
     * Passed: ShouldFindElementByLinkTextContainingEqualsSign  
     * Passed: ShouldFindElementByPartialLinkTextContainingEqualsSign  
     * Passed: ShouldFindElementsByClassWhenItIsInTheMiddleAmongMany  
@@ -600,85 +497,31 @@ Chrome 61.0.3163.100
     * Passed: ShouldFindGrandChildren  
     * Passed: ShouldFindMultipleElementsByLinkTextContainingEqualsSign  
     * Passed: ShouldFindMultipleElementsByPartialLinkTextContainingEqualsSign  
-    * FAILED: ShouldNotBeAbleToFindAnElementOnABlankPage  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldNotBeAbleToLocateASingleElementOnABlankPage  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldNotBeAbleToLocateByIdASingleElementThatDoesNotExist  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldNotBeAbleToFindAnElementOnABlankPage  
+    * Passed: ShouldNotBeAbleToLocateASingleElementOnABlankPage  
+    * Passed: ShouldNotBeAbleToLocateByIdASingleElementThatDoesNotExist  
     * Passed: ShouldNotBeAbleToLocateByIdMultipleElementsThatDoNotExist  
-    * FAILED: ShouldNotBeAbleToLocateByLinkTextASingleElementThatDoesNotExist  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldNotBeAbleToLocateByLinkTextASingleElementThatDoesNotExist  
     * Passed: ShouldNotBeAbleToLocateByLinkTextMultipleElementsThatDoNotExist  
-    * FAILED: ShouldNotBeAbleToLocateByNameASingleElementThatDoesNotExist  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldNotBeAbleToLocateByNameASingleElementThatDoesNotExist  
     * Passed: ShouldNotBeAbleToLocateByNameMultipleElementsThatDoNotExist  
-    * FAILED: ShouldNotBeAbleToLocateByTagNameASingleElementThatDoesNotExist  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldNotBeAbleToLocateByTagNameASingleElementThatDoesNotExist  
     * Passed: ShouldNotBeAbleToLocateByTagNameMultipleElementsThatDoNotExist  
-    * FAILED: ShouldNotFindElementByClassWhenTheNameQueriedIsShorterThanCandidateName  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldNotFindElementByCssSelectorWhenThereIsNoSuchElement  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldNotFindElementOutSideTree  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldNotFindElementByClassWhenTheNameQueriedIsShorterThanCandidateName  
+    * Passed: ShouldNotFindElementByCssSelectorWhenThereIsNoSuchElement  
+    * Passed: ShouldNotFindElementOutSideTree  
     * Passed: ShouldNotFindElementsByCssSelectorWhenThereIsNoSuchElement  
     * Passed: ShouldReturnElementsThatDoNotSupportTheNameProperty  
     * Passed: ShouldReturnTitleOfPageIfSet  
-    * FAILED: ShouldThrowAnExceptionWhenThereIsNoLinkToClick  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
+    * Passed: ShouldThrowAnExceptionWhenThereIsNoLinkToClick  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElements  
     * Passed: WhenFindingByNameShouldNotReturnById  
 
 
@@ -687,7 +530,7 @@ Chrome 61.0.3163.100
     * Skipped: ShouldReturnNullWhenGettingTheValueOfAPropertyThatIsNotListed  
 
 
-#### [ElementSelectingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementSelectingTest.cs): 17 passed, 0 failed  
+#### [ElementSelectingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ElementSelectingTest.cs): 16 passed, 1 failed  
     * Passed: ClickingDisabledSelectedCheckboxShouldBeNoop  
     * Passed: ClickingDisabledSelectedRadioButtonShouldBeNoop  
     * Passed: ClickingDisabledUnselectedCheckboxShouldBeNoop  
@@ -699,7 +542,8 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToSelectSelectableRadioButtonByClickingOnIt  
     * Passed: ShouldBeAbleToToggleAnEnabledSelectedCheckbox  
     * Passed: ShouldBeAbleToToggleAnEnabledUnselectedCheckbox  
-    * Passed: ShouldBeAbleToToggleEnabledMultiSelectOption  
+    * FAILED: ShouldBeAbleToToggleEnabledMultiSelectOption  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
     * Passed: ShouldBeAbleToToggleSelectableCheckboxByClickingOnIt  
     * Passed: ShouldNotBeAbleToSelectADisabledCheckbox  
     * Passed: ShouldNotBeAbleToSelectADisabledCheckboxDisabledWithRandomString  
@@ -711,7 +555,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldNotGenerateErrorsWhenOpeningANewPage  
 
 
-#### [ExecutingAsyncJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingAsyncJavascriptTest.cs): 6 passed, 11 failed  
+#### [ExecutingAsyncJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingAsyncJavascriptTest.cs): 11 passed, 6 failed  
     * Skipped: IncludesAlertTextInUnhandledAlertException  
     Does not handle async alerts  
     * FAILED: ShouldBeAbleToExecuteAsynchronousScripts  
@@ -721,29 +565,14 @@ Chrome 61.0.3163.100
     * FAILED: ShouldBeAbleToMakeXMLHttpRequestsAndWaitForTheResponse  
     System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Passed: ShouldBeAbleToPassMultipleArgumentsToAsyncScripts  
-    * FAILED: ShouldBeAbleToReturnAnArrayLiteralFromAnAsyncScript  
-      Expected: instance of <System.Collections.ObjectModel.ReadOnlyCollection`1[System.Object]>  
-		  But was:  <System.Collections.ObjectModel.ReadOnlyCollection`1[OpenQA.Selenium.IWebElement]>  
-		  
-    * FAILED: ShouldBeAbleToReturnAnArrayObjectFromAnAsyncScript  
-      Expected: instance of <System.Collections.ObjectModel.ReadOnlyCollection`1[System.Object]>  
-		  But was:  <System.Collections.ObjectModel.ReadOnlyCollection`1[OpenQA.Selenium.IWebElement]>  
-		  
+    * Passed: ShouldBeAbleToReturnAnArrayLiteralFromAnAsyncScript  
+    * Passed: ShouldBeAbleToReturnAnArrayObjectFromAnAsyncScript  
     * Passed: ShouldBeAbleToReturnArraysOfPrimitivesFromAsyncScripts  
-    * FAILED: ShouldBeAbleToReturnArraysOfWebElementsFromAsyncScripts  
-      Expected: instance of <System.Collections.ObjectModel.ReadOnlyCollection`1[OpenQA.Selenium.IWebElement]>  
-		  But was:  <System.Collections.ObjectModel.ReadOnlyCollection`1[System.Object]>  
-		  
+    * Passed: ShouldBeAbleToReturnArraysOfWebElementsFromAsyncScripts  
     * Passed: ShouldBeAbleToReturnJavascriptPrimitivesFromAsyncScripts_NeitherNullNorUndefined  
     * Passed: ShouldBeAbleToReturnJavascriptPrimitivesFromAsyncScripts_NullAndUndefined  
-    * FAILED: ShouldBeAbleToReturnWebElementsFromAsyncScripts  
-      Expected: instance of <OpenQA.Selenium.IWebElement>  
-		  But was:  <System.Collections.ObjectModel.ReadOnlyCollection`1[System.Object]>  
-		  
-    * FAILED: ShouldCatchErrorsWhenExecutingInitialScript  
-      Expected: <System.InvalidOperationException>  
-		  But was:  null  
-		  
+    * Passed: ShouldBeAbleToReturnWebElementsFromAsyncScripts  
+    * Passed: ShouldCatchErrorsWhenExecutingInitialScript  
     * FAILED: ShouldDetectPageLoadsWhileWaitingOnAnAsyncScriptAndReturnAnError  
       Expected: <System.InvalidOperationException>  
 		  But was:  null  
@@ -752,11 +581,19 @@ Chrome 61.0.3163.100
     * Passed: ShouldNotTimeoutIfScriptCallsbackInsideAZeroTimeout  
     * FAILED: ShouldTimeoutIfScriptDoesNotInvokeCallback  
       Expected: <OpenQA.Selenium.WebDriverTimeoutException>  
-		  But was:  null  
+		  But was:  <System.NotImplementedException: ToWebBrowserException: result was not received in 0 seconds  
+		   in Zu.AsyncWebDriver.Remote.SyncWebDriver.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebDriver.cs:line 133  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebDriverAdapter.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebDriverAdapter.cs:line 80  
+		   in OpenQA.Selenium.ExecutingAsyncJavascriptTest.<ShouldTimeoutIfScriptDoesNotInvokeCallback>b__10_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\ExecutingAsyncJavascriptTest.cs:line 123  
+		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldTimeoutIfScriptDoesNotInvokeCallbackWithAZeroTimeout  
       Expected: <OpenQA.Selenium.WebDriverTimeoutException>  
-		  But was:  null  
+		  But was:  <System.NotImplementedException: ToWebBrowserException: result was not received in 0 seconds  
+		   in Zu.AsyncWebDriver.Remote.SyncWebDriver.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebDriver.cs:line 133  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebDriverAdapter.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebDriverAdapter.cs:line 80  
+		   in OpenQA.Selenium.ExecutingAsyncJavascriptTest.<ShouldTimeoutIfScriptDoesNotInvokeCallbackWithAZeroTimeout>b__11_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\ExecutingAsyncJavascriptTest.cs:line 130  
+		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldTimeoutIfScriptDoesNotInvokeCallbackWithLongTimeout  
       Expected: <OpenQA.Selenium.WebDriverTimeoutException>  
@@ -772,7 +609,7 @@ Chrome 61.0.3163.100
     Does not handle async alerts  
 
 
-#### [ExecutingJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingJavascriptTest.cs): 34 passed, 3 failed  
+#### [ExecutingJavascriptTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ExecutingJavascriptTest.cs): 36 passed, 1 failed  
     * Passed: ExecutingLargeJavaScript  
     * Passed: JavascriptStringHandlingShouldWorkAsExpected  
     * Passed: PassingAndReturningADoubleShouldReturnADecimal  
@@ -790,8 +627,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToExecuteSimpleJavascriptAndReturnAString  
     * Passed: ShouldBeAbleToExecuteSimpleJavascriptAndReturnAStringArray  
     * Passed: ShouldBeAbleToExecuteSimpleJavascriptAndReturnAWebElement  
-    * FAILED: ShouldBeAbleToGrabTheBodyOfFrameOnceSwitchedTo  
-    BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
+    * Passed: ShouldBeAbleToGrabTheBodyOfFrameOnceSwitchedTo  
     * Passed: ShouldBeAbleToHandleAnArrayOfElementsAsAnObjectArray  
     * Passed: ShouldBeAbleToPassABooleanAsAnArgument  
     * Passed: ShouldBeAbleToPassACollectionAsArgument  
@@ -814,86 +650,76 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToPassMoreThanOneNumberAsArguments  
     * Passed: ShouldBeAbleToPassMoreThanOneStringAsArguments  
     * Passed: ShouldBeAbleToPassMoreThanOneWebElementAsArguments  
-    * FAILED: ShouldThrowAnExceptionWhenArgumentsWithStaleElementPassed  
-      Expected: <OpenQA.Selenium.StaleElementReferenceException>  
-		  But was:  null  
-		  
+    * Passed: ShouldThrowAnExceptionWhenArgumentsWithStaleElementPassed  
     * Passed: ShouldThrowAnExceptionWhenTheJavascriptIsBad  
     * Skipped: ShouldThrowExceptionIfExecutingOnNoPage  
     Reason for ignore: Failure indicates hang condition, which would break the test suite. Really needs a timeout set.  
 
 
-#### [FormHandlingTests.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FormHandlingTests.cs): 14 passed, 11 failed  
-    * Passed: CanClickOnAnExternalImplicitSubmitButton  
-    * Passed: CanClickOnAnExternalSubmitButton  
-    * Passed: CanClickOnAnImplicitSubmitButton  
-    * Passed: CanClickOnASubmitButton  
-    * Passed: ClickingOnUnclickableElementsDoesNothing  
+#### [FormHandlingTests.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FormHandlingTests.cs): 12 passed, 13 failed  
+    * FAILED: CanClickOnAnExternalImplicitSubmitButton  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: CanClickOnAnExternalSubmitButton  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: CanClickOnAnImplicitSubmitButton  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: CanClickOnASubmitButton  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: ClickingOnUnclickableElementsDoesNothing  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: EmptyTextBoxesShouldReturnAnEmptyStringNotNull  
     * FAILED: HandleFormWithJavascriptAction  
-    System.NotImplementedException : Method or operation is not implemented.  
+    System.InvalidOperationException : A command response was not received: Runtime.evaluate  
     * Passed: SendingKeyboardEventsShouldAppendTextInInputs  
     * Passed: SendingKeyboardEventsShouldAppendTextInInputsWithExistingValue  
     * Passed: SendingKeyboardEventsShouldAppendTextInTextAreas  
     * Passed: SendKeysKeepsCapitalization  
     * FAILED: ShouldBeAbleToAlterTheContentsOfAFileUploadInputElement  
-    System.ArgumentException : The path has an unacceptable form.  
-    * FAILED: ShouldBeAbleToClearTextFromInputElements  
-      Expected: 9  
-		  But was:  0  
-		  
-    * FAILED: ShouldBeAbleToClearTextFromTextAreas  
-      Expected: 21  
-		  But was:  0  
-		  
-    * Passed: ShouldBeAbleToClickImageButtons  
+    System.NotImplementedException : Method or operation is not implemented.  
+    * Passed: ShouldBeAbleToClearTextFromInputElements  
+    * Passed: ShouldBeAbleToClearTextFromTextAreas  
+    * FAILED: ShouldBeAbleToClickImageButtons  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: ShouldBeAbleToEnterTextIntoATextAreaBySettingItsValue  
     * FAILED: ShouldBeAbleToSendKeysToAFileUploadInputElementInAnXhtmlDocument  
-    System.ArgumentException : The path has an unacceptable form.  
-    * FAILED: ShouldBeAbleToSubmitForms  
-    Condition timed out: Browser title is not 'We Arrive Here'  
-    * Passed: ShouldBeAbleToUploadTheSameFileTwice  
-    * Passed: ShouldClickOnSubmitInputElements  
-    * FAILED: ShouldEnterDataIntoFormFields  
-      Expected string length 15 but was 9. Strings differ at index 0.  
-		  Expected: "changesome text"  
-		  But was:  "some text"  
-		  -----------^  
-		  
+    System.NotImplementedException : Method or operation is not implemented.  
+    * Passed: ShouldBeAbleToSubmitForms  
+    * FAILED: ShouldBeAbleToUploadTheSameFileTwice  
+    System.NotImplementedException : Method or operation is not implemented.  
+    * FAILED: ShouldClickOnSubmitInputElements  
+    System.NotImplementedException : ToWebBrowserException:   
+    * Passed: ShouldEnterDataIntoFormFields  
     * Skipped: ShouldNotBeAbleToSubmitAFormThatDoesNotExist  
     * FAILED: ShouldSubmitAFormUsingTheEnterKey  
     Condition timed out: Browser title is not 'We Arrive Here'  
     * FAILED: ShouldSubmitAFormUsingTheNewlineLiteral  
     Condition timed out: Browser title is not 'We Arrive Here'  
-    * FAILED: ShouldSubmitAFormWhenAnyElementWithinThatFormIsSubmitted  
-    Condition timed out: Browser title is not 'We Arrive Here'  
-    * FAILED: ShouldSubmitAFormWhenAnyInputElementWithinThatFormIsSubmitted  
-    Condition timed out: Browser title is not 'We Arrive Here'  
+    * Passed: ShouldSubmitAFormWhenAnyElementWithinThatFormIsSubmitted  
+    * Passed: ShouldSubmitAFormWhenAnyInputElementWithinThatFormIsSubmitted  
 
 
-#### [FrameSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FrameSwitchingTest.cs): 16 passed, 19 failed  
+#### [FrameSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/FrameSwitchingTest.cs): 18 passed, 17 failed  
     * Passed: ClosingTheFinalBrowserWindowShouldNotCauseAnExceptionToBeThrown  
     * FAILED: FrameSearchesShouldBeRelativeToTheCurrentlySelectedFrame  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    System.InvalidOperationException : Cannot access child value on Newtonsoft.Json.Linq.JValue.  
     * Passed: GetCurrentUrlShouldReturnTopLevelBrowsingContextUrl  
     * Passed: GetCurrentUrlShouldReturnTopLevelBrowsingContextUrlForIframes  
     * Passed: JavaScriptShouldExecuteInTheContextOfTheCurrentFrame  
     * Passed: ShouldAllowAUserToSwitchFromAnIframeBackToTheMainContentOfThePage  
     * FAILED: ShouldAllowTheUserToSwitchToAnIFrameAndRemainFocusedOnIt  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: ShouldAlwaysFocusOnTheTopMostFrameAfterANavigationEvent  
     * FAILED: ShouldBeAbleToClickInAFrame  
-    BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickInASubFrame  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
     * Passed: ShouldBeAbleToFindElementsInIframesByName  
     * Passed: ShouldBeAbleToFindElementsInIframesByXPath  
     * Passed: ShouldBeAbleToFlipToAFrameIdentifiedByItsId  
     * FAILED: ShouldBeAbleToSelectAFrameByName  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
     * Passed: ShouldBeAbleToSwitchToAFrameByItsID  
-    * FAILED: ShouldBeAbleToSwitchToAFrameByItsIndex  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * Passed: ShouldBeAbleToSwitchToAFrameByItsIndex  
     * Passed: ShouldBeAbleToSwitchToAFrameByItsName  
     * FAILED: ShouldBeAbleToSwitchToAFrameUsingAPreviouslyLocatedWebElement  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
@@ -902,8 +728,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldBeAbleToSwitchToAnIframeByItsName  
     * FAILED: ShouldBeAbleToSwitchToAnIFrameUsingAPreviouslyLocatedWebElement  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
-    * FAILED: ShouldBeAbleToSwitchToFrameWithNameContainingDot  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * Passed: ShouldBeAbleToSwitchToFrameWithNameContainingDot  
     * Skipped: ShouldBeAbleToSwitchToParentFrame  
     Browser does not support parent frame navigation  
     * Skipped: ShouldBeAbleToSwitchToParentFrameFromASecondLevelFrame  
@@ -911,27 +736,19 @@ Chrome 61.0.3163.100
     * Skipped: ShouldBeAbleToSwitchToParentFromAnIframe  
     Browser does not support parent frame navigation  
     * FAILED: ShouldBeAbleToSwitchToTheTopIfTheFrameIsDeletedFromUnderUs  
-    System.InvalidOperationException : Cannot access child value on Newtonsoft.Json.Linq.JValue.  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldContinueToReferToTheSameFrameOnceItHasBeenSelected  
-      Expected string length 8 but was 13. Strings differ at index 0.  
-		  Expected: "Success!"  
-		  But was:  "I like cheese"  
-		  -----------^  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldEnsureElementIsAFrameBeforeSwitching  
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(SyncWebElement frameElement) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 149  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(IWebElement frameElement) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 47  
-		   in OpenQA.Selenium.FrameSwitchingTest.<>c__DisplayClass12_0.<ShouldEnsureElementIsAFrameBeforeSwitching>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 148  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(IWebElement frameElement) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 96  
+		   in OpenQA.Selenium.FrameSwitchingTest.<>c__DisplayClass12_0.<ShouldEnsureElementIsAFrameBeforeSwitching>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 165  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldFocusOnTheReplacementWhenAFrameFollowsALinkToA_TopTargettedPage  
-      Expected string length 15 but was 12. Strings differ at index 0.  
-		  Expected: "XHTML Test Page"  
-		  But was:  "Unique title"  
-		  -----------^  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: ShouldNotAutomaticallySwitchFocusToAnIFrameWhenAPageContainingThemIsLoaded  
     * FAILED: ShouldOpenPageWithBrokenFrameset  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
@@ -942,30 +759,30 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 41  
-		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFound>b__16_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 208  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
+		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFound>b__16_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 225  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldThrowAnExceptionWhenAFrameCannotBeFoundByIndex  
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(Int32 frameIndex) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 107  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 35  
-		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFoundByIndex>b__17_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 215  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 68  
+		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFoundByIndex>b__17_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 232  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldThrowFrameNotFoundExceptionLookingUpSubFramesWithSuperFrameNames  
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <System.InvalidOperationException: Cannot access child value on Newtonsoft.Json.Linq.JValue.  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 41  
-		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowFrameNotFoundExceptionLookingUpSubFramesWithSuperFrameNames>b__15_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 200  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
+		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowFrameNotFoundExceptionLookingUpSubFramesWithSuperFrameNames>b__15_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 217  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * Skipped: SwitchingToParentFrameFromDefaultContextIsNoOp  
     Browser does not support parent frame navigation  
     * FAILED: testShouldBeAbleToClickInAFrameThatRewritesTopWindowLocation  
-    Condition timed out: Browser title was not 'Target page for issue 5237'  
+    System.NotImplementedException : ToWebBrowserException:   
 
 
 #### [GetMultipleAttributeTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/GetMultipleAttributeTest.cs): 5 passed, 0 failed  
@@ -1012,34 +829,31 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-#### [I18Test.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/I18Test.cs): 3 passed, 0 failed  
+#### [I18Test.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/I18Test.cs): 2 passed, 1 failed  
     * Passed: ShouldBeAbleToEnterHebrewTextFromLeftToRight  
     * Passed: ShouldBeAbleToEnterHebrewTextFromRightToLeft  
-    * Passed: ShouldBeAbleToReadChinese  
+    * FAILED: ShouldBeAbleToReadChinese  
+    System.NotImplementedException : ToWebBrowserException:   
 
 
-#### [ImplicitWaitTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ImplicitWaitTest.cs): 4 passed, 3 failed  
-    * Passed: ShouldImplicitlyWaitForAnElementToBeVisibleBeforeInteracting  
-    * Passed: ShouldImplicitlyWaitForASingleElement  
+#### [ImplicitWaitTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ImplicitWaitTest.cs): 3 passed, 4 failed  
+    * FAILED: ShouldImplicitlyWaitForAnElementToBeVisibleBeforeInteracting  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: ShouldImplicitlyWaitForASingleElement  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldImplicitlyWaitUntilAtLeastOneElementIsFoundWhenSearchingForMany  
-      Expected: greater than or equal to 1  
-		  But was:  0  
-		  
-    * Passed: ShouldReturnAfterFirstAttemptToFindManyAfterDisablingImplicitWaits  
-    * FAILED: ShouldReturnAfterFirstAttemptToFindOneAfterDisablingImplicitWaits  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
+    * FAILED: ShouldReturnAfterFirstAttemptToFindManyAfterDisablingImplicitWaits  
+    System.NotImplementedException : ToWebBrowserException:   
+    * Passed: ShouldReturnAfterFirstAttemptToFindOneAfterDisablingImplicitWaits  
     * Passed: ShouldStillFailToFindAnElemenstWhenImplicitWaitsAreEnabled  
-    * FAILED: ShouldStillFailToFindAnElementWhenImplicitWaitsAreEnabled  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+    * Passed: ShouldStillFailToFindAnElementWhenImplicitWaitsAreEnabled  
 
 
-#### [BasicKeyboardInterfaceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicKeyboardInterfaceTest.cs): 4 passed, 0 failed  
+#### [BasicKeyboardInterfaceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/Interactions/BasicKeyboardInterfaceTest.cs): 3 passed, 1 failed  
     * Passed: ShouldAllowBasicKeyboardInput  
-    * Passed: ShouldAllowBasicKeyboardInputOnActiveElement  
+    * FAILED: ShouldAllowBasicKeyboardInputOnActiveElement  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: ShouldAllowSendingKeyDownOnly  
     * Passed: ShouldAllowSendingKeysToActiveElement  
     * Skipped: ShouldAllowSendingKeysWithShiftPressed  
@@ -1069,7 +883,7 @@ Chrome 61.0.3163.100
     * Passed: ShouldAllowUsersToHoverOverElements  
     * FAILED: ShouldClickElementInIFrame  
     OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.NullReferenceException : The object reference does not point to an instance of the object.  
+		  ----> OpenQA.Selenium.NoSuchElementException : Element not found by id = span  
     * Passed: ShouldNotMoveToANullLocator  
 
 
@@ -1086,10 +900,10 @@ Chrome 61.0.3163.100
 		  
     * FAILED: CombiningShiftAndClickResultsInANewWindow  
     OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
+		  ----> System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: HoldingDownShiftKeyWhileClicking  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    OpenQA.Selenium.WebDriverException : Operation timed out  
+		  ----> OpenQA.Selenium.NoSuchElementException : Element not found by id = shiftKey  
     * Passed: MouseMovementWorksWhenNavigatingToAnotherPage  
     * FAILED: ShouldAllowClickingOnFormElements  
       Should have picked the last three options.  
@@ -1137,51 +951,39 @@ Chrome 61.0.3163.100
 
 #### [JavascriptEnabledBrowserTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/JavascriptEnabledBrowserTest.cs): 8 passed, 8 failed  
     * FAILED: ChangeEventIsFiredAppropriatelyWhenFocusIsLost  
-      Expected: "focus change blur" or "focus change blur"  
-		  But was:  "focus"  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: DocumentShouldReflectLatestDom  
-      Expected string length 15 but was 18. Strings differ at index 0.  
-		  Expected: "Fish and chips!"  
-		  But was:  "What's for dinner?"  
-		  -----------^  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: DocumentShouldReflectLatestTitle  
-      Expected string length 7 but was 18. Strings differ at index 0.  
-		  Expected: "Changed"  
-		  But was:  "Testing Javascript"  
-		  -----------^  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * Passed: IfNoElementHasFocusTheActiveElementIsTheBody  
     * FAILED: Issue80ClickShouldGenerateClickEvent  
-      Expected string length 7 but was 5. Strings differ at index 0.  
-		  Expected: "Clicked"  
-		  But was:  "Hello"  
-		  -----------^  
-		  
+    System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickALinkThatClosesAWindow  
-    OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.NotImplementedException : Method or operation is not implemented.  
+    System.NotImplementedException : Method or operation is not implemented.  
     * Passed: ShouldBeAbleToClickIfEvenSomethingHorribleHappens  
     * Passed: ShouldBeAbleToClickOnSubmitButtons  
     * Passed: ShouldBeAbleToDetermineTheLocationOfAnElement  
     * Passed: ShouldBeAbleToDetermineTheSizeOfAnElement  
     * FAILED: ShouldBeAbleToFindElementAfterJavascriptCausesANewPageToLoad  
-    Condition timed out: Browser title was not 'Page3'  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
     * FAILED: ShouldBeAbleToGetTheLocationOfAnElement  
     System.NotImplementedException : Method or operation is not implemented.  
     * Passed: ShouldBeAbleToSubmitFormsByCausingTheOnClickEventToFire  
     * Passed: ShouldBeAbleToSwitchToFocusedElement  
     * Passed: ShouldFireOnChangeEventWhenSettingAnElementsValue  
     * FAILED: ShouldWaitForLoadsToCompleteAfterJavascriptCausesANewPageToLoad  
-    Condition timed out: Browser title was not 'Page3'  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
 
 
-#### [MiscTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 3 passed, 1 failed  
+#### [MiscTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 2 passed, 2 failed  
     * Skipped: ShouldBeAbleToGetTheSourceOfAnXmlDocument  
     * FAILED: ShouldNotHaveProblemOpeningNonExistingPage  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : Page.navigate: Cannot navigate to invalid URL  
-    * Passed: ShouldReportTheCurrentUrlCorrectly  
+    * FAILED: ShouldReportTheCurrentUrlCorrectly  
+      Expected: "http://localhost:2310/HtmlForTests/macbeth.html"  
+		  But was:  null  
+		  
     * Passed: ShouldReturnPageSource  
     * Passed: ShouldReturnTitle  
 
@@ -1209,15 +1011,12 @@ Chrome 61.0.3163.100
     * Passed: UninitializedWebDriverDoesNotThrowException  
 
 
-#### [PageLoadingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PageLoadingTest.cs): 8 passed, 7 failed  
+#### [PageLoadingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PageLoadingTest.cs): 12 passed, 3 failed  
     * Passed: ShouldBeAbleToGetAFragmentOnTheCurrentPage  
     * Passed: ShouldBeAbleToLoadAPageWithFramesetsAndWaitUntilAllFramesAreLoaded  
-    * FAILED: ShouldBeAbleToNavigateBackInTheBrowserHistory  
-    Condition timed out: Browser title was not 'We Arrive Here'  
-    * FAILED: ShouldBeAbleToNavigateBackInTheBrowserHistoryInPresenceOfIframes  
-    Condition timed out: Browser title was not 'This page has iframes'  
-    * FAILED: ShouldBeAbleToNavigateForwardsInTheBrowserHistory  
-    Condition timed out: Browser title was not 'We Arrive Here'  
+    * Passed: ShouldBeAbleToNavigateBackInTheBrowserHistory  
+    * Passed: ShouldBeAbleToNavigateBackInTheBrowserHistoryInPresenceOfIframes  
+    * Passed: ShouldBeAbleToNavigateForwardsInTheBrowserHistory  
     * Passed: ShouldBeAbleToRefreshAPage  
     * FAILED: ShouldDoNothingIfThereIsNothingToGoBackTo  
       title is   
@@ -1239,10 +1038,7 @@ Chrome 61.0.3163.100
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : Page.navigate: Cannot navigate to invalid URL  
     * Skipped: ShouldTimeoutIfAPageTakesTooLongToLoad  
     Not implemented for browser  
-    * FAILED: ShouldWaitForDocumentToBeLoaded  
-      Expected: null  
-		  But was:  "Hello WebDriver"  
-		  
+    * Passed: ShouldWaitForDocumentToBeLoaded  
 
 
 #### [PartialLinkTextMatchTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/PartialLinkTextMatchTest.cs): 6 passed, 0 failed  
@@ -1259,7 +1055,7 @@ Chrome 61.0.3163.100
     * FAILED: ShouldGetCoordinatesInViewPortOfAnElementInAFrame  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldGetCoordinatesInViewPortOfAnElementInANestedFrame  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    OpenQA.Selenium.NoSuchElementException : Element not found by id = box  
     * FAILED: ShouldGetCoordinatesOfAHiddenElement  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldGetCoordinatesOfAnElementInAFrame  
@@ -1280,36 +1076,29 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
 
 
-#### [SelectElementHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SelectElementHandlingTest.cs): 4 passed, 0 failed  
-    * Passed: ShouldBeAbleToChangeTheSelectedOptionInASelect  
-    * Passed: ShouldBeAbleToSelectMoreThanOneOptionFromASelectWhichAllowsMultipleChoices  
-    * Passed: ShouldBePossibleToDeselectASingleOptionFromASelectWhichAllowsMultipleChoices  
-    * Passed: ShouldSelectFirstOptionByDefaultIfNoneIsSelected  
+#### [SelectElementHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SelectElementHandlingTest.cs): 0 passed, 4 failed  
+    * FAILED: ShouldBeAbleToChangeTheSelectedOptionInASelect  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
+    * FAILED: ShouldBeAbleToSelectMoreThanOneOptionFromASelectWhichAllowsMultipleChoices  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
+    * FAILED: ShouldBePossibleToDeselectASingleOptionFromASelectWhichAllowsMultipleChoices  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
+    * FAILED: ShouldSelectFirstOptionByDefaultIfNoneIsSelected  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
 
 
 #### [SlowLoadingPageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 2 passed, 1 failed  
     * FAILED: RefreshShouldBlockUntilPageLoads  
-      Expected: less than or equal to 0.063003299999999998d  
+      Expected: less than or equal to 0.062004099999999999d  
 		  But was:  3.0d  
 		  
     * Passed: ShouldBlockUntilIFramesAreLoaded  
     * Passed: ShouldBlockUntilPageLoads  
 
 
-#### [StaleElementReferenceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 0 passed, 3 failed  
-    * FAILED: OldPage  
-      Expected: <OpenQA.Selenium.StaleElementReferenceException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldNotCrashWhenCallingGetSizeOnAnObsoleteElement  
-      Expected: <OpenQA.Selenium.StaleElementReferenceException>  
-		  But was:  <System.InvalidOperationException: Cannot access child value on Newtonsoft.Json.Linq.JValue.  
-		   in Zu.AsyncWebDriver.Remote.SyncWebElement.GetSize() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 169  
-		   in Zu.AsyncWebDriver.Remote.SyncWebElement.get_Size() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 32  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.WebElementAdapter.get_Size() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 44  
-		   in OpenQA.Selenium.StaleElementReferenceTest.<>c__DisplayClass1_0.<ShouldNotCrashWhenCallingGetSizeOnAnObsoleteElement>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\StaleElementReferenceTest.cs:line 25  
-		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
-		  
+#### [StaleElementReferenceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 2 passed, 1 failed  
+    * Passed: OldPage  
+    * Passed: ShouldNotCrashWhenCallingGetSizeOnAnObsoleteElement  
     * FAILED: ShouldNotCrashWhenQueryingTheAttributeOfAStaleElement  
       Expected: <OpenQA.Selenium.StaleElementReferenceException>  
 		  But was:  null  
@@ -1336,18 +1125,16 @@ Chrome 61.0.3163.100
     * Passed: ShouldTakeScreenshotsOfThePage  
 
 
-#### [TargetLocatorTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TargetLocatorTest.cs): 2 passed, 5 failed  
-    * FAILED: ShouldSwitchToFrameByIndexAndBackToDefaultContent  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
-    * FAILED: ShouldSwitchToFrameByNameAndBackToDefaultContent  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+#### [TargetLocatorTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TargetLocatorTest.cs): 4 passed, 3 failed  
+    * Passed: ShouldSwitchToFrameByIndexAndBackToDefaultContent  
+    * Passed: ShouldSwitchToFrameByNameAndBackToDefaultContent  
     * Passed: ShouldSwitchToIframeByIndexAndBackToDefaultContent  
     * Passed: ShouldSwitchToIframeByNameAndBackToDefaultContent  
     * FAILED: ShouldThrowExceptionAfterSwitchingToNonExistingFrameIndex  
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(Int32 frameIndex) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 107  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 35  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 68  
 		   in OpenQA.Selenium.TargetLocatorTest.<ShouldThrowExceptionAfterSwitchingToNonExistingFrameIndex>b__0_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\TargetLocatorTest.cs:line 14  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1355,7 +1142,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in AsyncWebDriver.SeleniumAdapter.Chrome.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 41  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
 		   in OpenQA.Selenium.TargetLocatorTest.<ShouldThrowExceptionAfterSwitchingToNonExistingFrameName>b__1_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\TargetLocatorTest.cs:line 21  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1365,16 +1152,17 @@ Chrome 61.0.3163.100
 		  
 
 
-#### [TextHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 26 passed, 7 failed  
+#### [TextHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 25 passed, 8 failed  
     * Passed: GetTextWithLineBreakForInlineElement  
     * Passed: HavingInlineElementsShouldNotAffectHowTextIsReturned  
-    * Passed: ReadALargeAmountOfData  
+    * FAILED: ReadALargeAmountOfData  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * Passed: ShouldBeAbleToEnterDatesAfterFillingInOtherValuesFirst  
     * FAILED: ShouldBeAbleToSetMoreThanOneLineOfTextInATextArea  
-      Expected string length 43 but was 33. Strings differ at index 0.  
-		  Expected: "Example textI like cheese\n\nIt's really nice"  
+      Expected string length 31 but was 33. Strings differ at index 13.  
+		  Expected: "I like cheese\n\nIt's really nice"  
 		  But was:  "I like cheese\r\n\r\nIt's really nice"  
-		  -----------^  
+		  -------------------------^  
 		  
     * Passed: ShouldCollapseMultipleWhitespaceCharactersIntoASingleSpace  
     * Passed: ShouldConvertANonBreakingSpaceIntoANormalSpaceCharacter  
@@ -1434,11 +1222,8 @@ Chrome 61.0.3163.100
     * Passed: TextOfATextAreaShouldBeEqualToItsDefaultTextEvenAfterTyping  
 
 
-#### [TextPagesTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextPagesTest.cs): 0 passed, 1 failed  
-    * FAILED: FindingAnElementOnAPlainTextPageWillNeverWork  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
+#### [TextPagesTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextPagesTest.cs): 1 passed, 0 failed  
+    * Passed: FindingAnElementOnAPlainTextPageWillNeverWork  
     * Skipped: ShouldBeAbleToLoadASimplePageOfText  
     Chrome renders plain text pages as HTML with <pre> tags.  
     * Skipped: ShouldThrowExceptionWhenAddingCookieToAPageThatIsNotHtml  
@@ -1584,117 +1369,12 @@ Chrome 61.0.3163.100
 
 #### [UploadTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/UploadTest.cs): 0 passed, 2 failed  
     * FAILED: ShouldAllowFileUploading  
-    Condition timed out: Page source is: <!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml"><head>  
-		  <title>Upload Form</title>  
-		  <script>  
-		    var intervalId;  
-		    function onTick() {  
-		      var label = document.getElementById('upload_label');  
-		      label.innerHTML += '.';  
-		    }  
-		  
-		    function onUploadSubmit() {  
-		      document.getElementById('upload_target').contentWindow.document.body.  
-		          innerHTML = '';  
-		      var label = document.getElementById('upload_label');  
-		      label.innerHTML = 'Uploading "' + document.forms[0].upload.value + '"';  
-		      label.style.display = '';  
-		      intervalId = window.setInterval(onTick, 500);  
-		      return true;  
-		    }  
-		  
-		    function onUploadDone() {  
-		      var label = document.getElementById('upload_label');  
-		      label.style.display = 'none';  
-		      window.clearInterval(intervalId);  
-		      return true;  
-		    }  
-		  </script>  
-		</head>  
-		<body>  
-		<form action="/common/upload" method="post" name="upload_form" target="upload_target" enctype="multipart/form-data" onsubmit="onUploadSubmit();">  
-		  <div>  
-		    Enter a file to upload:  
-		    <div><input id="upload" name="upload" type="file" /></div>  
-		    <div><input id="go" type="submit" value="Go!" /></div>  
-		  </div>  
-		  <div id="upload_label" style="display:none"></div>  
-		  <iframe src="" id="upload_target" name="upload_target" style="width:300px;height:200px" cd_frame_id_="0ac0c9f59162bffa167c152c2a5d4280">  
-		  </iframe>  
-		</form>  
-		  
-		  
-		</body></html>  
+    System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldAllowFileUploadingUsingTransparentUploadElement  
-    Condition timed out: Page source is: <!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml"><head>  
-		  <title>Upload Form</title>  
-		  <style>  
-		    .fileUpload {  
-		      position: relative;  
-		      overflow: hidden;  
-		      margin: 10px;  
-			  background-color: #FFFFFF;  
-		      width: 50px;  
-		      text-align: center;  
-		    }  
-		    .fileUpload input.upload {  
-		      position: absolute;  
-		      top: 0;  
-		      right: 0;  
-		      margin: 0;  
-		      padding: 0;  
-		      font-size: 20px;  
-		      cursor: pointer;  
-		      opacity: 0;  
-		      filter: alpha(opacity=0);  
-		      height: 100%;  
-		      text-align: center;  
-		    }  
-		  </style>  
-		  <script>  
-		      var intervalId;  
-		      function onTick() {  
-		          var label = document.getElementById('upload_label');  
-		          label.innerHTML += '.';  
-		      }  
-		  
-		      function onUploadSubmit() {  
-		          document.getElementById('upload_target').contentWindow.document.body.  
-		          innerHTML = '';  
-		          var label = document.getElementById('upload_label');  
-		          label.innerHTML = 'Uploading "' + document.forms[0].upload.value + '"';  
-		          label.style.display = '';  
-		          intervalId = window.setInterval(onTick, 500);  
-		          return true;  
-		      }  
-		  
-		      function onUploadDone() {  
-		          var label = document.getElementById('upload_label');  
-		          label.style.display = 'none';  
-		          window.clearInterval(intervalId);  
-		          return true;  
-		      }  
-		  </script>  
-		</head>  
-		<body>  
-		<form action="/common/upload" method="post" name="upload_form" target="upload_target" enctype="multipart/form-data" onsubmit="onUploadSubmit();">  
-		  <div>  
-		    <div class="fileUpload">  
-		      <span>Upload</span>  
-		      <input id="upload" name="upload" type="file" class="upload" />  
-		    </div>  
-		    <div><input id="go" type="submit" value="Go!" /></div>  
-		  </div>  
-		  <div id="upload_label" style="display:none"></div>  
-		  <iframe src="" id="upload_target" name="upload_target" style="width:300px;height:200px" cd_frame_id_="9af06b7557d887fe7fb3aa5a6b6871e5">  
-		  </iframe>  
-		</form>  
-		  
-		  
-		</body></html>  
+    System.NotImplementedException : Method or operation is not implemented.  
 
 
-#### [VisibilityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/VisibilityTest.cs): 14 passed, 6 failed  
+#### [VisibilityTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/VisibilityTest.cs): 13 passed, 7 failed  
     * Passed: CorrectlyDetectMapElementsAreShown  
     * Skipped: ElementHiddenByOverflowXIsNotVisible  
     * Skipped: ElementHiddenByOverflowYIsNotVisible  
@@ -1706,24 +1386,27 @@ Chrome 61.0.3163.100
     * Passed: ParentNodeVisibleWhenAllChildrenAreAbsolutelyPositionedAndOverflowIsHidden  
     * Passed: ShouldAllowTheUserToTellIfAnElementIsDisplayedOrNot  
     * FAILED: ShouldBeAbleToClickOnElementsWithOpacityZero  
-      String lengths are both 1. Strings differ at index 0.  
-		  Expected: "1"  
-		  But was:  "0"  
-		  -----------^  
-		  
-    * Passed: ShouldBeAbleToSelectOptionsFromAnInvisibleSelect  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * FAILED: ShouldBeAbleToSelectOptionsFromAnInvisibleSelect  
+    System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
     * Passed: ShouldCountElementsAsVisibleIfStylePropertyHasBeenSet  
     * FAILED: ShouldModifyTheVisibilityOfAnElementDynamically  
-      Expected: False  
-		  But was:  True  
-		  
+    System.NullReferenceException : The object reference does not point to an instance of the object.  
     * FAILED: ShouldNotBeAbleToClickOnAnElementThatIsNotDisplayed  
       Expected: <OpenQA.Selenium.ElementNotVisibleException>  
-		  But was:  null  
+		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
+		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in OpenQA.Selenium.VisibilityTest.<>c__DisplayClass5_0.<ShouldNotBeAbleToClickOnAnElementThatIsNotDisplayed>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\VisibilityTest.cs:line 80  
+		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldNotBeAbleToSelectAnElementThatIsNotDisplayed  
       Expected: <OpenQA.Selenium.ElementNotVisibleException>  
-		  But was:  null  
+		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
+		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
+		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in OpenQA.Selenium.VisibilityTest.<>c__DisplayClass7_0.<ShouldNotBeAbleToSelectAnElementThatIsNotDisplayed>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\VisibilityTest.cs:line 100  
+		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
     * FAILED: ShouldNotBeAbleToTypeAnElementThatIsNotDisplayed  
       Expected: <OpenQA.Selenium.ElementNotVisibleException>  
@@ -1737,28 +1420,12 @@ Chrome 61.0.3163.100
     * Passed: ZeroSizedDivIsShownIfDescendantHasSize  
 
 
-#### [WebElementTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WebElementTest.cs): 5 passed, 8 failed  
+#### [WebElementTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WebElementTest.cs): 12 passed, 1 failed  
     * Passed: ElementShouldImplementWrapsDriver  
-    * FAILED: ElementShouldReturnOriginDriver  
-    System.NotImplementedException : Method or operation is not implemented.  
-    * FAILED: ShouldClearElement  
-      Expected string length 0 but was 7. Strings differ at index 0.  
-		  Expected: <string.Empty>  
-		  But was:  "a@#$з.у"  
-		  -----------^  
-		  
-    * FAILED: ShouldClearRenderedElement  
-      Expected string length 0 but was 7. Strings differ at index 0.  
-		  Expected: <string.Empty>  
-		  But was:  "a@#$з.у"  
-		  -----------^  
-		  
-    * FAILED: ShouldClickLinkElement  
-      Expected string length 15 but was 18. Strings differ at index 0.  
-		  Expected: "Fish and chips!"  
-		  But was:  "What's for dinner?"  
-		  -----------^  
-		  
+    * Passed: ElementShouldReturnOriginDriver  
+    * Passed: ShouldClearElement  
+    * Passed: ShouldClearRenderedElement  
+    * Passed: ShouldClickLinkElement  
     * Passed: ShouldGetAttributesFromElement  
     * Passed: ShouldGetElementName  
     * FAILED: ShouldGetElementText  
@@ -1769,28 +1436,19 @@ Chrome 61.0.3163.100
 		  
     * Passed: ShouldReturnWhetherElementIsDisplayed  
     * Passed: ShouldSendKeysToElement  
-    * FAILED: ShouldSubmitElement  
-      Expected: True  
-		  But was:  False  
-		  
-    * FAILED: ShouldThrowExceptionOnNonExistingElement  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldToggleElementAndCheckIfElementIsSelected  
-      Expected: True  
-		  But was:  False  
-		  
+    * Passed: ShouldSubmitElement  
+    * Passed: ShouldThrowExceptionOnNonExistingElement  
+    * Passed: ShouldToggleElementAndCheckIfElementIsSelected  
 
 
-#### [WindowSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowSwitchingTest.cs): 2 passed, 8 failed  
+#### [WindowSwitchingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/WindowSwitchingTest.cs): 1 passed, 9 failed  
     * FAILED: CanCallGetWindowHandlesAfterClosingAWindow  
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: CanCloseWindowWhenMultipleWindowsAreOpen  
     OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
-    * Passed: CanObtainAWindowHandle  
+		  ----> System.NotImplementedException : Method or operation is not implemented.  
+    * FAILED: CanObtainAWindowHandle  
+    System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ClickingOnAButtonThatClosesAnOpenWindowDoesNotCauseTheBrowserToHang  
     System.NotImplementedException : Method or operation is not implemented.  
     * Skipped: CloseShouldCloseCurrentHandleOnly  
@@ -1800,16 +1458,12 @@ Chrome 61.0.3163.100
     System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldBeAbleToIterateOverAllOpenWindows  
     OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
+		  ----> System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldGetBrowserHandles  
     OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
+		  ----> System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldSwitchFocusToANewWindowWhenItIsOpenedAndNotStopFutureOperations  
-    OpenQA.Selenium.WebDriverException : Operation timed out  
-		  ----> System.ArgumentNullException : The value can not be undefined.  
-		Parameter name: source  
+    System.NotImplementedException : Method or operation is not implemented.  
     * FAILED: ShouldThrowNoSuchWindowException  
     System.NotImplementedException : Method or operation is not implemented.  
     * Skipped: ShouldThrowNoSuchWindowExceptionOnAnAttemptToGetItsHandle  
@@ -1838,51 +1492,23 @@ Chrome 61.0.3163.100
     OneTimeSetUp: Not implemented in driver  
 
 
-#### [XPathElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 6 passed, 10 failed  
+#### [XPathElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 15 passed, 1 failed  
     * Passed: ShouldBeAbleToFindManyElementsRepeatedlyByXPath  
     * Passed: ShouldBeAbleToIdentifyElementsByClass  
-    * Passed: ShouldBeAbleToSearchForMultipleAttributes  
+    * FAILED: ShouldBeAbleToSearchForMultipleAttributes  
+    System.InvalidOperationException : A command response was not received: Input.dispatchMouseEvent  
     * Passed: ShouldFindElementsByXPath  
     * Passed: ShouldFindSingleElementByXPath  
     * Passed: ShouldLocateElementsWithGivenText  
-    * FAILED: ShouldThrowAnExceptionWhenThereIsNoLinkToClick  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowAnExceptionWhenThereIsNoLinkToClickAndItIsFoundWithXPath  
-      Expected: <OpenQA.Selenium.NoSuchElementException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElement  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
-    * FAILED: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElements  
-      Expected: <OpenQA.Selenium.InvalidSelectorException>  
-		  But was:  null  
-		  
+    * Passed: ShouldThrowAnExceptionWhenThereIsNoLinkToClick  
+    * Passed: ShouldThrowAnExceptionWhenThereIsNoLinkToClickAndItIsFoundWithXPath  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInDriverFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathIsSyntacticallyInvalidInElementFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInDriverFindElements  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElement  
+    * Passed: ShouldThrowInvalidSelectorExceptionWhenXPathReturnsWrongTypeInElementFindElements  
+
 
