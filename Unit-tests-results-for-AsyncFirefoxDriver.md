@@ -1,4 +1,4 @@
-## Unit tests results for AsyncChromeDriver 0.2.6 and Chrome 61
+## Unit tests results for AsyncFirefoxDriver 1.2.9 and Firefox 56.0
 
 Unit Tests from Selenuim run through [SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter) -> [SyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver/tree/master/AsyncWebDriver/SyncWrapper) -> [AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) -> [AsyncFirefoxDriver](https://github.com/ToCSharp/AsyncWebDriver/tree/master/AsyncFirefoxDriver)  
   
