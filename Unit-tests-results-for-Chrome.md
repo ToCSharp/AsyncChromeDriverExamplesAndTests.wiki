@@ -1,17 +1,18 @@
-## Unit tests results for AsyncChromeDriver 0.2.6 and Chrome 61
+## Unit tests results for AsyncChromeDriver 0.3.3 and Chrome 61
 
 Unit Tests from Selenuim run through [SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter) -> [SyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver/tree/master/AsyncWebDriver/SyncWrapper) -> [AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) -> [AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver)  
   
-[AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver) 0.2.8    
-[AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) 1.2.10  
-[AsyncChromeDriver.SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncChromeDriver.SeleniumAdapter) 0.1.3  
+[AsyncChromeDriver](https://github.com/ToCSharp/AsyncChromeDriver) 0.3.3      
+[AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) 1.2.12  
+[AsyncChromeDriver.SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncChromeDriver.SeleniumAdapter) 0.1.6  
 Chrome 61.0.3163.100  
+total="784" passed="515" failed="204" inconclusive="0" skipped="65" asserts="827"
   <br>
   
 * [AtomsInjectionTest](#atomsinjectiontestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [ChildrenFindingTest](#childrenfindingtestcs-21-passed-0-failed): 21 passed, 0 failed  
 * [ClearTest](#cleartestcs-3-passed-4-failed): 3 passed, 4 failed  
-* [ClickScrollingTest](#clickscrollingtestcs-7-passed-6-failed): 7 passed, 6 failed  
+* [ClickScrollingTest](#clickscrollingtestcs-8-passed-5-failed): 8 passed, 5 failed  
 * [ClickTest](#clicktestcs-19-passed-8-failed): 19 passed, 8 failed  
 * [CookieImplementationTest](#cookieimplementationtestcs-0-passed-28-failed): 0 passed, 28 failed  
 * [CookieTest](#cookietestcs-7-passed-0-failed): 7 passed, 0 failed  
@@ -42,29 +43,29 @@ Chrome 61.0.3163.100
 * [CombinedInputActionsTest](#combinedinputactionstestcs-5-passed-5-failed): 5 passed, 5 failed  
 * [DragAndDropTest](#draganddroptestcs-2-passed-8-failed): 2 passed, 8 failed  
 * [JavascriptEnabledBrowserTest](#javascriptenabledbrowsertestcs-8-passed-8-failed): 8 passed, 8 failed  
-* [MiscTest](#misctestcs-2-passed-2-failed): 2 passed, 2 failed  
+* [MiscTest](#misctestcs-3-passed-1-failed): 3 passed, 1 failed  
 * [NavigationTest](#navigationtestcs-5-passed-2-failed): 5 passed, 2 failed  
 * [ObjectStateAssumptionsTest](#objectstateassumptionstestcs-2-passed-1-failed): 2 passed, 1 failed  
 * [PageLoadingTest](#pageloadingtestcs-12-passed-3-failed): 12 passed, 3 failed  
 * [PartialLinkTextMatchTest](#partiallinktextmatchtestcs-6-passed-0-failed): 6 passed, 0 failed  
 * [PositionAndSizeTest](#positionandsizetestcs-1-passed-10-failed): 1 passed, 10 failed  
 * [SelectElementHandlingTest](#selectelementhandlingtestcs-0-passed-4-failed): 0 passed, 4 failed  
-* [SlowLoadingPageTest](#slowloadingpagetestcs-2-passed-1-failed): 2 passed, 1 failed  
+* [SlowLoadingPageTest](#slowloadingpagetestcs-0-passed-3-failed): 0 passed, 3 failed  
 * [StaleElementReferenceTest](#staleelementreferencetestcs-2-passed-1-failed): 2 passed, 1 failed  
 * [SvgDocumentTest](#svgdocumenttestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [SvgElementTest](#svgelementtestcs-2-passed-0-failed): 2 passed, 0 failed  
 * [TagNameTest](#tagnametestcs-1-passed-0-failed): 1 passed, 0 failed  
 * [TakesScreenshotTest](#takesscreenshottestcs-2-passed-0-failed): 2 passed, 0 failed  
 * [TargetLocatorTest](#targetlocatortestcs-4-passed-3-failed): 4 passed, 3 failed  
-* [TextHandlingTest](#texthandlingtestcs-25-passed-8-failed): 25 passed, 8 failed  
+* [TextHandlingTest](#texthandlingtestcs-26-passed-7-failed): 26 passed, 7 failed  
 * [TextPagesTest](#textpagestestcs-1-passed-0-failed): 1 passed, 0 failed  
-* [TypingTest](#typingtestcs-21-passed-18-failed): 21 passed, 18 failed  
+* [TypingTest](#typingtestcs-22-passed-17-failed): 22 passed, 17 failed  
 * [UploadTest](#uploadtestcs-0-passed-2-failed): 0 passed, 2 failed  
 * [VisibilityTest](#visibilitytestcs-13-passed-7-failed): 13 passed, 7 failed  
 * [WebElementTest](#webelementtestcs-12-passed-1-failed): 12 passed, 1 failed  
 * [WindowSwitchingTest](#windowswitchingtestcs-1-passed-9-failed): 1 passed, 9 failed  
 * [WindowTest](#windowtestcs-0-passed-0-failed): 0 passed, 0 failed  
-* [XPathElementFindingTest](#xpathelementfindingtestcs-15-passed-1-failed): 15 passed, 1 failed  
+* [XPathElementFindingTest](#xpathelementfindingtestcs-16-passed-0-failed): 16 passed, 0 failed  
 
 <br>
 
@@ -118,9 +119,8 @@ Chrome 61.0.3163.100
     * Passed: WritableTextInputShouldClear  
 
 
-#### [ClickScrollingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 7 passed, 6 failed  
-    * FAILED: ClickingOnAnchorScrollsPage  
-    System.NotImplementedException : ToWebBrowserException:   
+#### [ClickScrollingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/ClickScrollingTest.cs): 8 passed, 5 failed  
+    * Passed: ClickingOnAnchorScrollsPage  
     * FAILED: ShouldBeAbleToClickElementInAFrameThatIsOutOfView  
     System.NotImplementedException : ToWebBrowserException:   
     * FAILED: ShouldBeAbleToClickElementThatIsOutOfViewInAFrame  
@@ -271,7 +271,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.WebDriverException>  
 		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
 		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in Zu.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\WebElementAdapter.cs:line 181  
 		   in OpenQA.Selenium.CorrectEventFiringTest.<ClickOverlappingElements>b__27_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\CorrectEventFiringTest.cs:line 391  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -581,17 +581,13 @@ Chrome 61.0.3163.100
     * Passed: ShouldNotTimeoutIfScriptCallsbackInsideAZeroTimeout  
     * FAILED: ShouldTimeoutIfScriptDoesNotInvokeCallback  
       Expected: <OpenQA.Selenium.WebDriverTimeoutException>  
-		  But was:  <System.NotImplementedException: ToWebBrowserException: result was not received in 0 seconds  
-		   in Zu.AsyncWebDriver.Remote.SyncWebDriver.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebDriver.cs:line 133  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebDriverAdapter.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebDriverAdapter.cs:line 80  
-		   in OpenQA.Selenium.ExecutingAsyncJavascriptTest.<ShouldTimeoutIfScriptDoesNotInvokeCallback>b__10_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\ExecutingAsyncJavascriptTest.cs:line 123  
-		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
+		  But was:  null  
 		  
     * FAILED: ShouldTimeoutIfScriptDoesNotInvokeCallbackWithAZeroTimeout  
       Expected: <OpenQA.Selenium.WebDriverTimeoutException>  
 		  But was:  <System.NotImplementedException: ToWebBrowserException: result was not received in 0 seconds  
-		   in Zu.AsyncWebDriver.Remote.SyncWebDriver.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebDriver.cs:line 133  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebDriverAdapter.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebDriverAdapter.cs:line 80  
+		   in Zu.AsyncWebDriver.Remote.SyncWebDriver.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebDriver.cs:line 151  
+		   in Zu.SeleniumAdapter.WebDriverAdapterBase.ExecuteAsyncScript(String script, Object[] args) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\WebDriverAdapterBase.cs:line 69  
 		   in OpenQA.Selenium.ExecutingAsyncJavascriptTest.<ShouldTimeoutIfScriptDoesNotInvokeCallbackWithAZeroTimeout>b__11_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\ExecutingAsyncJavascriptTest.cs:line 130  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -669,7 +665,7 @@ Chrome 61.0.3163.100
     System.NotImplementedException : ToWebBrowserException:   
     * Passed: EmptyTextBoxesShouldReturnAnEmptyStringNotNull  
     * FAILED: HandleFormWithJavascriptAction  
-    System.InvalidOperationException : A command response was not received: Runtime.evaluate  
+    System.TimeoutException : The operation has timed out.  
     * Passed: SendingKeyboardEventsShouldAppendTextInInputs  
     * Passed: SendingKeyboardEventsShouldAppendTextInInputsWithExistingValue  
     * Passed: SendingKeyboardEventsShouldAppendTextInTextAreas  
@@ -743,7 +739,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(SyncWebElement frameElement) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 149  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(IWebElement frameElement) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 96  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(IWebElement frameElement) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 96  
 		   in OpenQA.Selenium.FrameSwitchingTest.<>c__DisplayClass12_0.<ShouldEnsureElementIsAFrameBeforeSwitching>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 165  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -759,7 +755,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 82  
 		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFound>b__16_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 225  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -767,7 +763,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(Int32 frameIndex) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 107  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 68  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 68  
 		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowAnExceptionWhenAFrameCannotBeFoundByIndex>b__17_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 232  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -775,7 +771,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <System.InvalidOperationException: Cannot access child value on Newtonsoft.Json.Linq.JValue.  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 82  
 		   in OpenQA.Selenium.FrameSwitchingTest.<ShouldThrowFrameNotFoundExceptionLookingUpSubFramesWithSuperFrameNames>b__15_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\FrameSwitchingTest.cs:line 217  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -976,14 +972,11 @@ Chrome 61.0.3163.100
     System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
 
 
-#### [MiscTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 2 passed, 2 failed  
+#### [MiscTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/MiscTest.cs): 3 passed, 1 failed  
     * Skipped: ShouldBeAbleToGetTheSourceOfAnXmlDocument  
     * FAILED: ShouldNotHaveProblemOpeningNonExistingPage  
     BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : Page.navigate: Cannot navigate to invalid URL  
-    * FAILED: ShouldReportTheCurrentUrlCorrectly  
-      Expected: "http://localhost:2310/HtmlForTests/macbeth.html"  
-		  But was:  null  
-		  
+    * Passed: ShouldReportTheCurrentUrlCorrectly  
     * Passed: ShouldReturnPageSource  
     * Passed: ShouldReturnTitle  
 
@@ -995,8 +988,10 @@ Chrome 61.0.3163.100
 		  
     * Passed: ShouldAcceptInvalidUrlsUsingUris  
     * FAILED: ShouldGoBackAndForward  
-      Expected: "Hello WebDriver"  
-		  But was:  null  
+      Expected string length 15 but was 20. Strings differ at index 0.  
+		  Expected: "Hello WebDriver"  
+		  But was:  "Macbeth: Entire Play"  
+		  -----------^  
 		  
     * Passed: ShouldGoToUrlUsingString  
     * Passed: ShouldGoToUrlUsingUri  
@@ -1087,13 +1082,19 @@ Chrome 61.0.3163.100
     System.InvalidCastException : Неinозможно преобразоinать тип данного объекта к типу значения.  
 
 
-#### [SlowLoadingPageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 2 passed, 1 failed  
+#### [SlowLoadingPageTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/SlowLoadingPageTest.cs): 0 passed, 3 failed  
     * FAILED: RefreshShouldBlockUntilPageLoads  
-      Expected: less than or equal to 0.062004099999999999d  
+      Expected: less than or equal to 0.31003949999999997d  
 		  But was:  3.0d  
 		  
-    * Passed: ShouldBlockUntilIFramesAreLoaded  
-    * Passed: ShouldBlockUntilPageLoads  
+    * FAILED: ShouldBlockUntilIFramesAreLoaded  
+      Expected: less than or equal to 0.30504019999999998d  
+		  But was:  3.0d  
+		  
+    * FAILED: ShouldBlockUntilPageLoads  
+      Expected: less than or equal to 0.30203959999999996d  
+		  But was:  3.0d  
+		  
 
 
 #### [StaleElementReferenceTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/StaleElementReferenceTest.cs): 2 passed, 1 failed  
@@ -1134,7 +1135,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(Int32 frameIndex) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 107  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 68  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(Int32 frameIndex) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 68  
 		   in OpenQA.Selenium.TargetLocatorTest.<ShouldThrowExceptionAfterSwitchingToNonExistingFrameIndex>b__0_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\TargetLocatorTest.cs:line 14  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1142,7 +1143,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.NoSuchFrameException>  
 		  But was:  <BaristaLabs.ChromeDevTools.Runtime.CommandResponseException: DOM.requestNode: Invalid parameters - objectId: string value expected  
 		   in Zu.AsyncWebDriver.Remote.SyncRemoteTargetLocator.Frame(String frameName) in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncRemoteTargetLocator.cs:line 128  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\TargetLocatorAdapter.cs:line 82  
+		   in Zu.SeleniumAdapter.TargetLocatorAdapter.Frame(String frameName) in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\TargetLocatorAdapter.cs:line 82  
 		   in OpenQA.Selenium.TargetLocatorTest.<ShouldThrowExceptionAfterSwitchingToNonExistingFrameName>b__1_0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\TargetLocatorTest.cs:line 21  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1152,11 +1153,10 @@ Chrome 61.0.3163.100
 		  
 
 
-#### [TextHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 25 passed, 8 failed  
+#### [TextHandlingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TextHandlingTest.cs): 26 passed, 7 failed  
     * Passed: GetTextWithLineBreakForInlineElement  
     * Passed: HavingInlineElementsShouldNotAffectHowTextIsReturned  
-    * FAILED: ReadALargeAmountOfData  
-    System.NullReferenceException : The object reference does not point to an instance of the object.  
+    * Passed: ReadALargeAmountOfData  
     * Passed: ShouldBeAbleToEnterDatesAfterFillingInOtherValuesFirst  
     * FAILED: ShouldBeAbleToSetMoreThanOneLineOfTextInATextArea  
       Expected string length 31 but was 33. Strings differ at index 13.  
@@ -1230,7 +1230,7 @@ Chrome 61.0.3163.100
     Chrome allows addition of cookie on text pages  
 
 
-#### [TypingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TypingTest.cs): 21 passed, 18 failed  
+#### [TypingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/TypingTest.cs): 22 passed, 17 failed  
     * FAILED: AllPrintableKeys  
       Text should contain ' up: 16'. Actual text: press: 33 press: 34 press: 35 press: 36 press: 37 press: 38 press: 39 press: 40 press: 41 press: 42 press: 43 press: 44 press: 45 press: 46 press: 47 press: 48 press: 49 press: 50 press: 51 press: 52 press: 53 press: 54 press: 55 press: 56 press: 57 press: 58 press: 59 press: 60 press: 61 press: 62 press: 63 press: 64 press: 32 press: 65 press: 66 press: 67 press: 68 press: 69 press: 70 press: 71 press: 72 press: 73 press: 74 press: 75 press: 76 press: 77 press: 78 press: 79 press: 80 press: 81 press: 82 press: 83 press: 84 press: 85 press: 86 press: 87 press: 88 press: 89 press: 90 press: 32 press: 91 press: 92 press: 93 press: 94 press: 95 press: 96 press: 97 press: 98 press: 99 press: 100 press: 101 press: 102 press: 103 press: 104 press: 105 press: 106 press: 107 press: 108 press: 109 press: 110 press: 111 press: 112 press: 113 press: 114 press: 115 press: 116 press: 117 press: 118 press: 119 press: 120 press: 121 press: 122 press: 123 press: 124 press: 125 press: 126  
 		  Expected: True  
@@ -1295,8 +1295,7 @@ Chrome 61.0.3163.100
     ChromeDriver2 does not support contentEditable yet  
     * Skipped: ShouldBeAbleToTypeIntoEmptyContentEditableElement  
     ChromeDriver2 does not support contentEditable yet  
-    * FAILED: ShouldBeAbleToTypeIntoTinyMCE  
-    BaristaLabs.ChromeDevTools.Runtime.CommandResponseException : DOM.requestNode: Invalid parameters - objectId: string value expected  
+    * Passed: ShouldBeAbleToTypeIntoTinyMCE  
     * Passed: ShouldBeAbleToTypeOnAnEmailInputField  
     * Passed: ShouldBeAbleToTypeOnANumberInputField  
     * Passed: ShouldBeAbleToTypeQuoteMarks  
@@ -1396,7 +1395,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.ElementNotVisibleException>  
 		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
 		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in Zu.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\WebElementAdapter.cs:line 181  
 		   in OpenQA.Selenium.VisibilityTest.<>c__DisplayClass5_0.<ShouldNotBeAbleToClickOnAnElementThatIsNotDisplayed>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\VisibilityTest.cs:line 80  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1404,7 +1403,7 @@ Chrome 61.0.3163.100
       Expected: <OpenQA.Selenium.ElementNotVisibleException>  
 		  But was:  <System.NullReferenceException: The object reference does not point to an instance of the object.  
 		   in Zu.AsyncWebDriver.Remote.SyncWebElement.Click() in D:\vs3\AsyncWebDriver\AsyncWebDriver\SyncWrapper\SyncWebElement.cs:line 283  
-		   in Zu.AsyncChromeDriver.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncChromeDriver.SeleniumAdapter\Chrome\WebElementAdapter.cs:line 181  
+		   in Zu.SeleniumAdapter.WebElementAdapter.Click() in D:\vs3\AsyncChromeDriverExamplesAndTests\SeleniumAdapter\WebElementAdapter.cs:line 181  
 		   in OpenQA.Selenium.VisibilityTest.<>c__DisplayClass7_0.<ShouldNotBeAbleToSelectAnElementThatIsNotDisplayed>b__0() in D:\vs3\AsyncChromeDriverExamplesAndTests\AsyncWebDriver.SeleniumAdapter.Common.Tests\VisibilityTest.cs:line 100  
 		   in NUnit.Framework.Assert.Throws(IResolveConstraint expression, TestDelegate code, String message, Object[] args)>  
 		  
@@ -1492,11 +1491,10 @@ Chrome 61.0.3163.100
     OneTimeSetUp: Not implemented in driver  
 
 
-#### [XPathElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 15 passed, 1 failed  
+#### [XPathElementFindingTest.cs](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncWebDriver.SeleniumAdapter.Common.Tests/XPathElementFindingTest.cs): 16 passed, 0 failed  
     * Passed: ShouldBeAbleToFindManyElementsRepeatedlyByXPath  
     * Passed: ShouldBeAbleToIdentifyElementsByClass  
-    * FAILED: ShouldBeAbleToSearchForMultipleAttributes  
-    System.InvalidOperationException : A command response was not received: Input.dispatchMouseEvent  
+    * Passed: ShouldBeAbleToSearchForMultipleAttributes  
     * Passed: ShouldFindElementsByXPath  
     * Passed: ShouldFindSingleElementByXPath  
     * Passed: ShouldLocateElementsWithGivenText  
