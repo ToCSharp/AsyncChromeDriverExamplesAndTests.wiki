@@ -6,6 +6,7 @@ Unit Tests from Selenuim run through [SeleniumAdapter](https://github.com/ToCSha
 [AsyncWebDriver](https://github.com/ToCSharp/AsyncWebDriver) 1.2.12  
 [AsyncFirefoxDriver.SeleniumAdapter](https://github.com/ToCSharp/AsyncChromeDriverExamplesAndTests/tree/master/AsyncFirefoxDriver.SeleniumAdapter) 0.1.5  
 Firefox 56.0  
+total="784" passed="572" failed="171" inconclusive="0" skipped="41" asserts="898"
   <br>
 
 * [AtomsInjectionTest](#atomsinjectiontestcs-1-passed-0-failed): 1 passed, 0 failed  
